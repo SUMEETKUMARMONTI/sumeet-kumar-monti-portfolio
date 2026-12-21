@@ -1,58 +1,65 @@
-# Sumeet Kumar Monti • Portfolio
+# Sumeet Kumar Monti · Developer Portfolio
 
-Use Node 24 and npm from the directory containing package.json.
+**[Visit the live portfolio](https://sumeet-kumar-monti.vercel.app/)** · [Explore projects](https://sumeet-kumar-monti.vercel.app/#projects) · [Try the training lab](https://sumeet-kumar-monti.vercel.app/#training) · [View résumé](https://sumeet-kumar-monti.vercel.app/resume.pdf)
 
-```sh
-npm install
+I build Python applications and teach technical concepts through interactive examples. This portfolio brings together my work in backend development, computer vision and technical training. Each project explains the problem, the implementation and the result.
+
+![Desktop homepage in dark mode with a network illustration surrounding Sumeet’s portrait](docs/screenshots/home-1440.jpg)
+
+## What to explore
+
+- **[Sumeet Ki Dukaan](https://sumeet-ki-dukaan.onrender.com/)** — Try a simulated checkout or [read the source](https://github.com/SUMEETKUMARMONTI/SUMEET-KI-DUKAAN) to see how FastAPI and PostgreSQL handle competing orders for the last item in stock.
+- **[VisionGuard AI](https://sumeet-kumar-monti.vercel.app/#projects)** — Explore a crowd monitoring dashboard that uses OpenCV and YOLOv8n to count people and flag crowded scenes.
+- **[Interactive training lab](https://sumeet-kumar-monti.vercel.app/#training)** — Move the detection threshold and compare precision, recall and F1. The exercise uses illustrative data so visitors can see how fewer false alarms can mean more missed detections.
+
+## Screenshots
+
+| Project gallery · desktop | Home · mobile |
+| --- | --- |
+| [![Project cards and technology filters](docs/screenshots/projects-1440.jpg)](docs/screenshots/projects-1440.jpg) | [<img src="docs/screenshots/home-390.jpg" width="175" alt="Mobile homepage in light mode">](docs/screenshots/home-390.jpg) |
+
+## Tech stack
+
+| Layer | Tools |
+| --- | --- |
+| Application | Next.js 16 App Router, React 19, TypeScript |
+| Interface | Tailwind CSS 4, custom CSS, Lucide icons |
+| Graphics and images | Three.js, WebGL, Sharp |
+| Quality | Playwright, ESLint, TypeScript, Prettier |
+| Delivery | Static export, GitHub, Vercel |
+
+## Design decisions
+
+**Navigation adapts to the screen.** The [navigation component](src/components/Deck.tsx) supports keyboard, wheel and swipe input. On smaller screens, sections scroll vertically. Each section has a shareable URL.
+
+**Graphics are optional.** The [portrait animation](src/components/Islands.tsx) loads on demand and skips WebGL on compact displays or when visitors prefer reduced motion. The training chart renders with the initial page so the lesson does not depend on a second download.
+
+**Content lives in one place.** [Portfolio data](src/data/portfolio.json) supplies project descriptions, skills and training examples. The [page](src/app/page.tsx) uses that data to build the project gallery and filters.
+
+## Run locally
+
+Use Node.js 24 and npm.
+
+```bash
+git clone https://github.com/SUMEETKUMARMONTI/sumeet-kumar-monti-portfolio.git
+cd sumeet-kumar-monti-portfolio
+npm ci
 npm run dev
 ```
 
-Open the local URL printed in the terminal. To check a production export run the following commands.
+Open [localhost:3000](http://localhost:3000). Local development works without credentials. For a custom site origin, copy [.env.example](.env.example) to `.env.local` and set `NEXT_PUBLIC_ORIGIN` without a trailing slash.
 
-```sh
+## Build and test
+
+```bash
 npm run lint
-npx tsc --noEmit
 npm run build
+npx playwright install chromium
+node --env-file-if-exists=.env.local -e "process.env.STATIC_TEST='1'; import('./test.mjs')"
 ```
 
-The build writes out/. Serve it over HTTP. The server-rendered page and static slides are in src/app/page.tsx. The layout defines the social metadata and Person schema. Deck handles hash navigation, input, focus, and slide visibility. The portrait network uses a dynamically imported Three.js scene with a small WebGL2 renderer. CSS handles the skill ring and training bars. The sample exercise uses illustrative data, separate from observed VisionGuard results.
+The [browser tests](test.mjs) use the static build in `out/` and exercise all eight sections at 360, 768, 1024 and 1440 pixels. They check navigation, theme switching, project filters, training results, contact links and horizontal overflow.
 
-## Navigation
+## Deployment
 
-Desktop uses a perspective coverflow. Arrow keys, Page Up and Page Down, horizontal swipes, the footer dots and arrow buttons change slides. Wheel events first scroll a long slide to the edge. On narrow screens native vertical scrolling has proximity snapping. Reduced motion removes depth and animated transitions. Use #home, #about, #projects, #skills, #experience, #training, #publications or #contact. A skill label rotates with its ring and opens a filtered project list when selected. All clears the filter.
-
-## Editing
-
-Edit src/data/portfolio.json, then run npm run format and rebuild. Keep the eight section names in the same order as their IDs. Edit the role cards and corresponding roleText together. The location, company, project details and other unfinished fields use a TODO: prefix. Keep that prefix until a field is ready. Avoid private notes. The contact phone and WhatsApp links are public, including the phone in JSON-LD. The mail form opens an email draft until contact.form contains a Formspree HTTPS endpoint. Use no secrets in the JSON.
-
-For a project, duplicate an existing object and use a unique id. Supply title, problem, approach, result, stack and tags. Set image to a root-relative WebP path in public, github and demo to full URLs and action to link text. The api slot requires its full stack, GitHub and demo. The data slot needs dataset, cleaning, eda, model, metricsText and notebook. Add matching names to ring for project filtering. Put units and context in VisionGuard metric strings. Use a public GIF or video path for video. Task Manager uses a sample image until image is filled.
-
-Certificate preview images live in public/certificates. Use matching ID.webp and ID.pdf filenames. The ai-python record uses the supplied image. Blockchain is course-only. Verification badges depend on a real verification URL. Internship dates are inclusive in India time. Update both displayed dates and ISO start/end if they change.
-
-**TODO: replace public/resume.pdf** with your revised Python and FastAPI/SQL résumé, including trainer and tech assistant availability and the Python Programming Intern entry. The supplied PDF is unchanged in this revision. Confirm dates and employer before publishing.
-
-## Vercel
-
-1. In Vercel import the project directory containing package.json, or link it with the CLI below. Use Node 24, install with npm ci, build with npm run build, and publish out as a static site using the Other preset. Keep the default base path empty.
-2. Set NEXT_PUBLIC_ORIGIN in Project Settings → Environment Variables for production to the final HTTPS site origin without a trailing slash. Replace https://YOUR-SITE.vercel.app with your assigned domain. For a local production build, put the same setting in .env.local. Without it, metadata defaults to localhost. NEXT_PUBLIC_PLAUSIBLE_DOMAIN is optional.
-3. The build runs prepare.mjs to set the date in India time, generate share.png and write sitemap.xml and robots.txt. If Vercel assigns a new domain, set the origin and redeploy. Inspect the canonical URL, share image, download links, WhatsApp and contact options before circulating the link.
-
-```sh
-npx vercel login
-npx vercel
-npx vercel --prod
-```
-
-The local files CAREER_REPORT.md, mobile-audit.json and test.mjs are ignored. If already tracked, remove them from the Git index before publishing. The optional local test script expects a server at URL or http://127.0.0.1:3100/ and a Playwright Chromium installation.
-
-
-## Automatic deployment
-
-Vercel builds pushes to `main` for [the live portfolio](https://sumeet-kumar-monti.vercel.app/). Check the deployment commit in Vercel before verifying the live site. Keep production settings in Vercel and local overrides in the ignored `.env.local` file.
-
-After installing Playwright Chromium, run the responsive checks against production in PowerShell.
-
-```powershell
-$env:URL = 'https://sumeet-kumar-monti.vercel.app/'
-node test.mjs
-```
+Vercel builds pushes to `main` and publishes the [production site](https://sumeet-kumar-monti.vercel.app/). The [build preparation script](prepare.mjs) generates the social preview, sitemap and robots file. Production settings live in Vercel.
