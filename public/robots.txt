@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sumeet-kumar-monti.vercel.app/sitemap.xml

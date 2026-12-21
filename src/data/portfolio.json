@@ -1,0 +1,546 @@
+{
+  "name": "Sumeet Kumar Monti",
+  "headline": "Python & FastAPI/SQL Developer | Data Science | Technical Trainer",
+  "summary": "I use Python to count people in video streams and make a green cloth disappear on camera. I’m looking for work building APIs and SQL-backed apps or teaching students how they work.",
+  "contact": {
+    "email": "sumeetkrm07@gmail.com",
+    "GitHub": "https://github.com/SUMEETKUMARMONTI",
+    "LinkedIn": "https://www.linkedin.com/in/sumeetkumarmonti932003/",
+    "form": "TODO: add Formspree endpoint",
+    "phone": "+918825153510",
+    "whatsapp": "https://wa.me/918825153510?text=Hi%20Sumeet%2C%20I%20saw%20your%20portfolio"
+  },
+  "education": "B.E. in Computer Science and Engineering",
+  "location": "TODO: add preferred city, remote or India",
+  "skills": {
+    "FastAPI & SQL": [
+      "FastAPI",
+      "REST APIs",
+      "SQL",
+      "MySQL"
+    ],
+    "Python": [
+      "Python",
+      "Data structures",
+      "OOP",
+      "Web data retrieval"
+    ],
+    "AI & vision": [
+      "AI foundations",
+      "Computer vision",
+      "YOLOv8n",
+      "OpenCV",
+      "Person detection",
+      "NumPy",
+      "HSV color segmentation"
+    ],
+    "Data science": [
+      "Data retrieval",
+      "Data processing",
+      "Data visualization",
+      "Python database access"
+    ],
+    "Django": [
+      "Django",
+      "JSON web services",
+      "Web deployment"
+    ],
+    "Databases": [
+      "SQL",
+      "MySQL",
+      "Relational databases",
+      "DBMS"
+    ],
+    "Training": [
+      "AI instruction",
+      "Programming instruction",
+      "Technical communication"
+    ],
+    "Tools": [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Debugging"
+    ],
+    "Foundations": [
+      "Algorithms",
+      "Operating systems",
+      "Computer networks"
+    ],
+    "Web": [
+      "REST APIs",
+      "HTML",
+      "CSS",
+      "Responsive design",
+      "JWT",
+      "Password hashing",
+      "Email scheduling"
+    ]
+  },
+  "experience": [
+    {
+      "role": "Python Programming Intern",
+      "company": "TODO: add internship company",
+      "dates": "15 Dec 2026 – 15 Jan 2027",
+      "start": "2026-12-15",
+      "end": "2027-01-15",
+      "bullets": [
+        "TODO: add what you built, tools used and outcomes"
+      ]
+    },
+    {
+      "role": "Fullstack Web Development Intern",
+      "company": "InternCircle · Virtual",
+      "dates": "25 Oct – 15 Dec 2026",
+      "bullets": [
+        "A reviewer approved all five assigned projects.",
+        "TODO: add project 1 and tools used",
+        "TODO: add project 2 and tools used",
+        "TODO: add project 3 and tools used",
+        "TODO: add project 4 and tools used",
+        "TODO: add project 5 and tools used"
+      ],
+      "proof": "interncircle"
+    },
+    {
+      "role": "AI Trainer and Developer",
+      "company": "TerraMind EdTech Pvt. Ltd.",
+      "dates": "May – Nov 2026",
+      "bullets": [
+        "Completed a six-month internship at TerraMind EdTech Pvt. Ltd.",
+        "Developed AI solutions for educational and operational use.",
+        "Taught students AI and programming concepts in technical training sessions.",
+        "TODO: add student count and specific topics taught",
+        "TODO: identify AI solutions and outcomes"
+      ]
+    },
+    {
+      "role": "Software Development Engineer Trainee",
+      "company": "ByteXL · Mohali",
+      "dates": "May – Nov 2025",
+      "bullets": [
+        "Integrated REST APIs and debugged web application modules.",
+        "Completed six months of training in full-stack development, algorithms, databases, networks and operating systems."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "dukaan",
+      "title": "SUMEET KI DUKAAN",
+      "image": "/dukaan.jpg",
+      "problem": "What happens when two shoppers try to buy the last item at the same time?",
+      "approach": "I built a React storefront and a FastAPI backend. Checkout locks the inventory rows in PostgreSQL and reserves stock in the same transaction as the order. Cancelling a pending order restores the stock.",
+      "result": "Customers can save favourites, manage addresses, try a simulated QR payment, track orders and review delivered items. Admins can monitor sales, update inventory and moderate reviews.",
+      "metrics": {
+        "AI assistance": "I used OpenAI Codex to help implement features, debug checkout and write regression tests."
+      },
+      "tags": [
+        "Python",
+        "Full stack"
+      ],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "React",
+        "TypeScript",
+        "Docker"
+      ],
+      "github": "https://github.com/SUMEETKUMARMONTI/SUMEET-KI-DUKAAN",
+      "demo": "https://sumeet-ki-dukaan.onrender.com/",
+      "action": "Visit live store"
+    },
+    {
+      "title": "VisionGuard AI",
+      "problem": "How can an operator track crowd density as a video stream changes?",
+      "approach": "Processed video frames with OpenCV and used YOLOv8n to detect people.",
+      "result": "The dashboard shows the person count in real time and flags crowds over a set limit.",
+      "tags": [
+        "Python",
+        "ML",
+        "Computer vision"
+      ],
+      "stack": [
+        "Python",
+        "OpenCV",
+        "YOLOv8n",
+        "Flask"
+      ],
+      "github": "https://github.com/SUMEETKUMARMONTI/VisionGuard-AI",
+      "demo": "#training",
+      "id": "crowd",
+      "image": "/crowd.webp",
+      "action": "Try threshold lesson",
+      "metrics": {
+        "precision": "TODO: precision",
+        "recall": "TODO: recall",
+        "fps": "TODO: FPS on test clip"
+      },
+      "video": "TODO: add video or GIF"
+    },
+    {
+      "id": "cloak",
+      "title": "Invisible Cloak Pro",
+      "problem": "How can a green cloth disappear from a live camera feed?",
+      "approach": "I sampled the cloth’s color in HSV, softened the mask edges and replaced the selected pixels with a saved background.",
+      "result": "The cloth disappears in real time. A side-by-side view shows the original frame, mask and finished effect.",
+      "tags": [
+        "Python",
+        "Computer vision"
+      ],
+      "stack": [
+        "Python",
+        "OpenCV",
+        "NumPy"
+      ],
+      "github": "https://github.com/SUMEETKUMARMONTI/invisible-cloak-opencv-code",
+      "image": "/cloak.webp",
+      "demo": "https://github.com/SUMEETKUMARMONTI/invisible-cloak-opencv-code/blob/main/screenshots/output.png",
+      "action": "See output"
+    },
+    {
+      "title": "Skycast Weather",
+      "problem": "People need to check local conditions without scanning raw weather data.",
+      "approach": "Connected a location search to a weather API and organized the response into a responsive dashboard.",
+      "result": "Users can compare temperature, humidity and wind for a selected location.",
+      "tags": [
+        "Web"
+      ],
+      "stack": [
+        "React",
+        "Vite",
+        "JavaScript",
+        "REST APIs",
+        "HTML",
+        "CSS"
+      ],
+      "github": "https://github.com/SUMEETKUMARMONTI/skycast-3d-weather",
+      "demo": "https://skycast-3d-weather.vercel.app",
+      "id": "weather",
+      "image": "/weather.webp",
+      "action": "Live demo"
+    },
+    {
+      "title": "Task Manager",
+      "problem": "Users need private task lists and deadline reminders.",
+      "approach": "Protected task routes with JWT, hashed passwords with bcrypt and scheduled reminder emails.",
+      "result": "Each user has a private task list with priorities, deadlines and email reminders.",
+      "tags": [
+        "Backend",
+        "Automation"
+      ],
+      "stack": [
+        "MongoDB",
+        "Express",
+        "React",
+        "Node",
+        "JWT",
+        "bcrypt",
+        "Nodemailer",
+        "node-cron"
+      ],
+      "github": "TODO: add repository",
+      "demo": "TODO: add live demo",
+      "id": "tasks",
+      "image": "TODO: original screenshot",
+      "action": "Live demo",
+      "sampleImage": "/tasks.webp"
+    },
+    {
+      "id": "api",
+      "title": "FastAPI + SQL API",
+      "problem": "TODO: problem",
+      "approach": "TODO: approach",
+      "stack": [
+        "TODO: stack"
+      ],
+      "result": "TODO: results",
+      "github": "TODO: repository",
+      "demo": "TODO: live demo",
+      "tags": [
+        "FastAPI",
+        "SQL"
+      ],
+      "action": "Live demo"
+    },
+    {
+      "id": "data",
+      "title": "Data Science project",
+      "dataset": "TODO: dataset",
+      "cleaning": "TODO: cleaning",
+      "eda": "TODO: exploratory analysis",
+      "model": "TODO: model",
+      "metricsText": "TODO: metrics",
+      "notebook": "TODO: notebook or Kaggle URL",
+      "stack": [],
+      "tags": [
+        "Data science"
+      ]
+    }
+  ],
+  "achievements": [
+    "Blockchain for Secure Transaction · IJSREM · 2025",
+    "AI Based Speech Impairment Therapy · IGCAI · 2025"
+  ],
+  "roles": [
+    "Python Developer",
+    "FastAPI / SQL Developer",
+    "Data Scientist (entry level)",
+    "Technical Trainer / Tech Assistant"
+  ],
+  "updated": "2026-12-21",
+  "sample": [
+    {
+      "threshold": 0.3,
+      "tp": 96,
+      "fp": 24,
+      "fn": 4
+    },
+    {
+      "threshold": 0.5,
+      "tp": 90,
+      "fp": 10,
+      "fn": 10
+    },
+    {
+      "threshold": 0.7,
+      "tp": 78,
+      "fp": 4,
+      "fn": 22
+    },
+    {
+      "threshold": 0.9,
+      "tp": 51,
+      "fp": 1,
+      "fn": 49
+    }
+  ],
+  "additional": {
+    "title": "Additional technologies",
+    "note": "Working knowledge of JavaScript, the MERN stack, Java and C++, applied in academic and personal projects.",
+    "items": [
+      "JavaScript",
+      "MERN stack",
+      "MongoDB",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "Java",
+      "C++ (STL)"
+    ]
+  },
+  "focus": "Open to Technical Trainer and Tech Assistant roles",
+  "proof": [
+    {
+      "id": "interncircle",
+      "issuer": "InternCircle",
+      "title": "Fullstack Web Development",
+      "kind": "Virtual internship",
+      "date": "15 Dec 2026",
+      "url": "https://interncircle.in/verify.html?code=2ba4617c7e996a52772a6f1fdf94a1dc942758bd9edf394056ec3c44491d932d",
+      "tags": [
+        "Web development"
+      ]
+    },
+    {
+      "id": "ai-python",
+      "issuer": "Chandigarh University",
+      "title": "Industry Ready Program for AI with Python",
+      "date": "27 May – 6 Jul 2024",
+      "kind": "Six-week summer training",
+      "url": "",
+      "tags": [
+        "Python",
+        "AI"
+      ]
+    },
+    {
+      "id": "python-data",
+      "title": "Python for Everybody",
+      "issuer": "University of Michigan",
+      "date": "29 Oct 2024",
+      "tags": [
+        "Python",
+        "Data structures",
+        "Web APIs",
+        "Data visualization"
+      ],
+      "url": "https://coursera.org/verify/specialization/AXZEHK3TOBJW",
+      "kind": "Specialization"
+    },
+    {
+      "id": "sql",
+      "title": "Databases and SQL for Data Science with Python",
+      "issuer": "IBM",
+      "date": "13 Mar 2024",
+      "tags": [
+        "SQL",
+        "Databases",
+        "Data science",
+        "Python"
+      ],
+      "url": "https://coursera.org/verify/EPDY2TLKAS5C",
+      "kind": "Course"
+    },
+    {
+      "id": "django",
+      "title": "Django for Everybody",
+      "issuer": "University of Michigan",
+      "date": "19 Oct 2024",
+      "tags": [
+        "Django",
+        "JSON",
+        "SQL",
+        "Deployment"
+      ],
+      "url": "https://coursera.org/verify/specialization/A9FI441V4GUN",
+      "kind": "Specialization"
+    },
+    {
+      "id": "ai",
+      "title": "AI Foundations: How Artificial Intelligence Works",
+      "issuer": "IBM",
+      "date": "25 Nov 2025",
+      "tags": [
+        "Artificial intelligence",
+        "AI foundations"
+      ],
+      "url": "https://coursera.org/verify/HLN1V6MB58GV",
+      "kind": "Course"
+    },
+    {
+      "id": "vision",
+      "title": "Introduction to Computer Vision",
+      "issuer": "University of Colorado Boulder",
+      "date": "24 Feb 2026",
+      "tags": [
+        "Computer vision",
+        "AI"
+      ],
+      "url": "https://coursera.org/verify/BJ02CWIUGY1S",
+      "kind": "Course"
+    },
+    {
+      "id": "python",
+      "title": "Programming in Python",
+      "issuer": "Meta",
+      "date": "16 Jun 2024",
+      "tags": [
+        "Python",
+        "Programming"
+      ],
+      "url": "https://coursera.org/verify/U6DXFW3NXT6E",
+      "kind": "Course"
+    },
+    {
+      "id": "blockchain",
+      "issuer": "Chandigarh University",
+      "title": "Blockchain A–Z: Building Decentralized Applications",
+      "date": "June–July 2023",
+      "kind": "36 hours · 91%",
+      "url": "",
+      "tags": []
+    }
+  ],
+  "profile": "/profile.webp",
+  "training": {
+    "topics": [
+      "Python",
+      "SQL",
+      "AI foundations",
+      "Computer vision"
+    ],
+    "syllabus": [
+      "Use Python lists and functions to summarize counts from video frames.",
+      "Store observations in SQL and group them by time interval.",
+      "Evaluate detection errors and compare precision with recall."
+    ],
+    "lesson": "How does a confidence threshold change a people count?",
+    "intro": "Imagine a detector looking for 100 labeled people. Raise the confidence threshold to reject uncertain detections. Compare how many false alarms disappear with how many people the detector misses.",
+    "exercise": "Try 0.5 and 0.7. Which threshold would you choose if missing a person costs more than a false alarm?",
+    "answer": "At 0.5 the model misses 10 people. At 0.7 it misses 22. The lower threshold catches 12 more people at the cost of 6 extra false alarms.",
+    "workshops": "TODO: add confirmed workshop dates, audiences and links",
+    "testimonials": "TODO: add approved testimonials",
+    "support": "I’m available to support labs, help debug code, write documentation and guide students and teams through onboarding."
+  },
+  "taskSample": [
+    "Review API responses",
+    "Test a reminder",
+    "Update the project notes"
+  ],
+  "availability": "Open to work · 2026 CSE graduate",
+  "call": "Call or WhatsApp any time",
+  "roleText": [
+    "Video processing, automation and application logic.",
+    "REST endpoints and relational data models.",
+    "Data preparation, exploration and model evaluation.",
+    "Teaching Python, SQL and AI basics or supporting students, labs and technical teams."
+  ],
+  "about": "I taught AI and programming at TerraMind and worked on web applications at ByteXL and InternCircle. I like starting a lesson with a result students can see, then showing them the code behind it.",
+  "djangoNote": "Learned and applied with the help of official documentation and AI assistance.",
+  "sections": [
+    "Home",
+    "About & roles",
+    "Projects",
+    "Skills",
+    "Experience",
+    "Training",
+    "Publications & certificates",
+    "Contact"
+  ],
+  "ui": {
+    "projects": "View projects",
+    "resume": "Download résumé",
+    "preview": "Preview résumé",
+    "assistant": "Tech Assistant",
+    "syllabus": "Sample syllabus",
+    "lesson": "Sample session",
+    "data": "Illustrative sample data",
+    "publications": "Publications",
+    "certificates": "Certificates",
+    "contact": "Let’s connect",
+    "network": "A rotating network of connected data points surrounds the portrait.",
+    "filter": "Choose a technology to explore matching projects.",
+    "available": "Ongoing",
+    "title": "Target roles",
+    "sample": "Interactive sample",
+    "threshold": "Confidence threshold",
+    "metrics": [
+      "Precision",
+      "Recall",
+      "F1"
+    ],
+    "empty": "No matching projects. Clear the filters to see all projects."
+  },
+  "ring": [
+    "Python",
+    "OpenCV",
+    "React",
+    "Node",
+    "HTML",
+    "JWT"
+  ],
+  "ids": [
+    "home",
+    "about",
+    "projects",
+    "skills",
+    "experience",
+    "training",
+    "publications",
+    "contact"
+  ],
+  "brand": "SKM",
+  "school": "Chandigarh University · Mohali, Punjab · 2026",
+  "academics": [
+    {
+      "value": "8.3+",
+      "label": "CGPA · Final two years of B.E."
+    },
+    {
+      "value": "≈85%",
+      "label": "Class 12"
+    }
+  ]
+}
