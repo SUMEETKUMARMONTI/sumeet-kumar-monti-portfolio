@@ -45,3 +45,14 @@ npx vercel --prod
 
 The local files CAREER_REPORT.md, mobile-audit.json and test.mjs are ignored. If already tracked, remove them from the Git index before publishing. The optional local test script expects a server at URL or http://127.0.0.1:3100/ and a Playwright Chromium installation.
 
+
+## Automatic deployment
+
+Vercel builds pushes to `main` for [the live portfolio](https://sumeet-kumar-monti.vercel.app/). Check the deployment commit in Vercel before verifying the live site. Keep production settings in Vercel and local overrides in the ignored `.env.local` file.
+
+After installing Playwright Chromium, run the responsive checks against production in PowerShell.
+
+```powershell
+$env:URL = 'https://sumeet-kumar-monti.vercel.app/'
+node test.mjs
+```
