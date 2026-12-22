@@ -1,7 +1,7 @@
 {
   "name": "Sumeet Kumar Monti",
-  "headline": "Python & FastAPI/SQL Developer | Data Science | Technical Trainer",
-  "summary": "I use Python to count people in video streams and make a green cloth disappear on camera. I’m looking for work building APIs and SQL-backed apps or teaching students how they work.",
+  "headline": "Python Backend Developer | Technical Trainer",
+  "summary": "I build REST APIs with FastAPI and PostgreSQL and teach Python through interactive examples. Try the store checkout or explore how a detection threshold changes precision and recall.",
   "contact": {
     "email": "sumeetkrm07@gmail.com",
     "GitHub": "https://github.com/SUMEETKUMARMONTI",
@@ -13,68 +13,69 @@
   "education": "B.E. in Computer Science and Engineering",
   "location": "TODO: add preferred city, remote or India",
   "skills": {
-    "FastAPI & SQL": [
+    "Python backend": [
+      "Python",
       "FastAPI",
       "REST APIs",
+      "JWT",
+      "bcrypt",
+      "pytest"
+    ],
+    "SQL & databases": [
       "SQL",
-      "MySQL"
+      "PostgreSQL",
+      "SQLAlchemy",
+      "Alembic",
+      "MySQL",
+      "MongoDB"
     ],
-    "Python": [
-      "Python",
-      "Data structures",
-      "OOP",
-      "Web data retrieval"
+    "Technical training": [
+      "Python instruction",
+      "AI workshops",
+      "Debugging",
+      "Presentation skills"
     ],
-    "AI & vision": [
-      "AI foundations",
-      "Computer vision",
-      "YOLOv8n",
+    "Computer vision": [
       "OpenCV",
+      "YOLOv8n",
       "Person detection",
-      "NumPy",
-      "HSV color segmentation"
+      "HSV segmentation"
     ],
-    "Data science": [
-      "Data retrieval",
-      "Data processing",
-      "Data visualization",
-      "Python database access"
+    "Machine learning": [
+      "NumPy",
+      "pandas",
+      "Matplotlib",
+      "scikit-learn",
+      "Model evaluation"
+    ],
+    "Web development": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "Vite",
+      "Node.js",
+      "Express.js"
+    ],
+    "Testing & delivery": [
+      "Git",
+      "GitHub Actions",
+      "Docker",
+      "Playwright",
+      "Render",
+      "Vercel"
+    ],
+    "CS foundations": [
+      "Data structures",
+      "Algorithms",
+      "OOP",
+      "DBMS",
+      "Operating systems",
+      "Networks"
     ],
     "Django": [
       "Django",
       "JSON web services",
       "Web deployment"
-    ],
-    "Databases": [
-      "SQL",
-      "MySQL",
-      "Relational databases",
-      "DBMS"
-    ],
-    "Training": [
-      "AI instruction",
-      "Programming instruction",
-      "Technical communication"
-    ],
-    "Tools": [
-      "Git",
-      "GitHub",
-      "VS Code",
-      "Debugging"
-    ],
-    "Foundations": [
-      "Algorithms",
-      "Operating systems",
-      "Computer networks"
-    ],
-    "Web": [
-      "REST APIs",
-      "HTML",
-      "CSS",
-      "Responsive design",
-      "JWT",
-      "Password hashing",
-      "Email scheduling"
     ]
   },
   "experience": [
@@ -103,25 +104,42 @@
       "proof": "interncircle"
     },
     {
-      "role": "AI Trainer and Developer",
-      "company": "TerraMind EdTech Pvt. Ltd.",
+      "role": "AI Developer & Trainer",
+      "company": "TerraMind EdTech Pvt. Ltd. · Chandigarh",
       "dates": "May – Nov 2026",
       "bullets": [
-        "Completed a six-month internship at TerraMind EdTech Pvt. Ltd.",
-        "Developed AI solutions for educational and operational use.",
-        "Taught students AI and programming concepts in technical training sessions.",
-        "TODO: add student count and specific topics taught",
-        "TODO: identify AI solutions and outcomes"
+        "Taught Python and artificial intelligence through step-by-step coding examples.",
+        "Helped students trace errors and explain their fixes. Developed AI applications for educational and operational needs."
       ]
     },
     {
-      "role": "Software Development Engineer Trainee",
-      "company": "ByteXL · Mohali",
+      "role": "SDE Trainee",
+      "company": "byteXL · Mohali",
       "dates": "May – Nov 2025",
       "bullets": [
-        "Integrated REST APIs and debugged web application modules.",
-        "Completed six months of training in full-stack development, algorithms, databases, networks and operating systems."
+        "Practised data structures, algorithms and object-oriented programming through coding and debugging exercises.",
+        "Studied full-stack development, database systems, operating systems and computer networks."
       ]
+    },
+    {
+      "role": "AI with Python Trainee",
+      "company": "Chandigarh University · Remote",
+      "dates": "May – Jul 2024",
+      "bullets": [
+        "Prepared datasets with pandas and NumPy and visualized patterns with Matplotlib.",
+        "Trained, tested and evaluated scikit-learn models during a six-week summer programme."
+      ],
+      "proof": "ai-python"
+    },
+    {
+      "role": "Blockchain Trainee",
+      "company": "Chandigarh University · Remote",
+      "dates": "Jun – Jul 2023",
+      "bullets": [
+        "Earned 91% in a 36-hour course on decentralized applications.",
+        "Worked with Ethereum and smart contracts and studied how distributed ledgers support transaction processing."
+      ],
+      "proof": "blockchain"
     }
   ],
   "projects": [
@@ -130,19 +148,22 @@
       "title": "SUMEET KI DUKAAN",
       "image": "/dukaan.jpg",
       "problem": "What happens when two shoppers try to buy the last item at the same time?",
-      "approach": "I built a React storefront and a FastAPI backend. Checkout locks the inventory rows in PostgreSQL and reserves stock in the same transaction as the order. Cancelling a pending order restores the stock.",
-      "result": "Customers can save favourites, manage addresses, try a simulated QR payment, track orders and review delivered items. Admins can monitor sales, update inventory and moderate reviews.",
+      "approach": "I used FastAPI and SQLAlchemy to lock PostgreSQL inventory rows and reserve stock in the same transaction as order creation. Cancelling a pending order restores stock.",
+      "result": "Customers can verify their email, try a simulated QR payment and track orders. Admins manage inventory and reviews. I tested the backend with pytest and GitHub Actions.",
       "metrics": {
         "AI assistance": "I used OpenAI Codex to help implement features, debug checkout and write regression tests."
       },
       "tags": [
         "Python",
+        "Backend",
         "Full stack"
       ],
       "stack": [
         "Python",
         "FastAPI",
         "PostgreSQL",
+        "SQL",
+        "REST APIs",
         "React",
         "TypeScript",
         "Docker"
@@ -150,6 +171,28 @@
       "github": "https://github.com/SUMEETKUMARMONTI/SUMEET-KI-DUKAAN",
       "demo": "https://sumeet-ki-dukaan.onrender.com/",
       "action": "Visit live store"
+    },
+    {
+      "id": "lab",
+      "title": "Interactive Training Lab",
+      "problem": "How can a learner see why reducing false alarms can also increase missed detections?",
+      "approach": "Built a threshold slider with Next.js and TypeScript. The chart renders with the page, so the lesson needs no extra download.",
+      "result": "Learners compare precision, recall and F1 on sample data. I tested navigation and layout at four screen widths with Playwright.",
+      "tags": [
+        "Training",
+        "Web"
+      ],
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Playwright",
+        "Vercel"
+      ],
+      "image": "/training-portfolio.jpg",
+      "github": "https://github.com/SUMEETKUMARMONTI/sumeet-kumar-monti-portfolio",
+      "demo": "#training",
+      "action": "Try the lesson"
     },
     {
       "title": "VisionGuard AI",
@@ -200,9 +243,34 @@
       "action": "See output"
     },
     {
-      "title": "Skycast Weather",
+      "title": "Full-Stack Task Manager",
+      "problem": "Users need private task lists and deadline reminders.",
+      "approach": "Built REST APIs with Express.js and MongoDB. Protected routes with JWT, hashed passwords with bcrypt and scheduled deadline reminders with cron and Nodemailer.",
+      "result": "Each user has a private task list with priorities, deadlines and email reminders.",
+      "tags": [
+        "Backend",
+        "Automation"
+      ],
+      "stack": [
+        "MongoDB",
+        "Express.js",
+        "React",
+        "Node.js",
+        "REST APIs",
+        "JWT",
+        "Nodemailer"
+      ],
+      "github": "TODO: add repository",
+      "demo": "TODO: add live demo",
+      "id": "tasks",
+      "image": "TODO: original screenshot",
+      "action": "Live demo",
+      "sampleImage": "/tasks.webp"
+    },
+    {
+      "title": "Skycast | 3D Weather Dashboard",
       "problem": "People need to check local conditions without scanning raw weather data.",
-      "approach": "Connected a location search to a weather API and organized the response into a responsive dashboard.",
+      "approach": "Integrated the Weather.com API with a React and Vite dashboard that displays current conditions for a selected location.",
       "result": "Users can compare temperature, humidity and wind for a selected location.",
       "tags": [
         "Web"
@@ -222,30 +290,21 @@
       "action": "Live demo"
     },
     {
-      "title": "Task Manager",
-      "problem": "Users need private task lists and deadline reminders.",
-      "approach": "Protected task routes with JWT, hashed passwords with bcrypt and scheduled reminder emails.",
-      "result": "Each user has a private task list with priorities, deadlines and email reminders.",
+      "id": "legacy",
+      "title": "Developer Portfolio | React & Vite",
+      "problem": "How can visitors browse projects, skills and experience on both phones and desktops?",
+      "approach": "Built the original portfolio with reusable React components and a responsive layout using Vite and JavaScript.",
+      "result": "The original site grouped projects and experience into sections. The current Next.js portfolio adds an interactive training lab.",
       "tags": [
-        "Backend",
-        "Automation"
+        "Web"
       ],
       "stack": [
-        "MongoDB",
-        "Express",
         "React",
-        "Node",
-        "JWT",
-        "bcrypt",
-        "Nodemailer",
-        "node-cron"
+        "Vite",
+        "JavaScript"
       ],
-      "github": "TODO: add repository",
-      "demo": "TODO: add live demo",
-      "id": "tasks",
-      "image": "TODO: original screenshot",
-      "action": "Live demo",
-      "sampleImage": "/tasks.webp"
+      "demo": "https://www.linkedin.com/in/sumeetkumarmonti932003/details/projects/",
+      "action": "LinkedIn projects"
     },
     {
       "id": "api",
@@ -285,11 +344,11 @@
   ],
   "roles": [
     "Python Developer",
-    "FastAPI / SQL Developer",
+    "Python Backend Developer",
     "Data Scientist (entry level)",
     "Technical Trainer / Tech Assistant"
   ],
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "sample": [
     {
       "threshold": 0.3,
@@ -318,7 +377,7 @@
   ],
   "additional": {
     "title": "Additional technologies",
-    "note": "Working knowledge of JavaScript, the MERN stack, Java and C++, applied in academic and personal projects.",
+    "note": "Java and C++ in academic projects. Ethereum and smart contracts in blockchain training.",
     "items": [
       "JavaScript",
       "MERN stack",
@@ -330,7 +389,7 @@
       "C++ (STL)"
     ]
   },
-  "focus": "Open to Technical Trainer and Tech Assistant roles",
+  "focus": "Open to Python backend development and technical training roles",
   "proof": [
     {
       "id": "interncircle",
@@ -473,11 +532,11 @@
   "call": "Call or WhatsApp any time",
   "roleText": [
     "Video processing, automation and application logic.",
-    "REST endpoints and relational data models.",
+    "FastAPI, PostgreSQL transactions and API testing.",
     "Data preparation, exploration and model evaluation.",
     "Teaching Python, SQL and AI basics or supporting students, labs and technical teams."
   ],
-  "about": "I taught AI and programming at TerraMind and worked on web applications at ByteXL and InternCircle. I like starting a lesson with a result students can see, then showing them the code behind it.",
+  "about": "At TerraMind, I taught Python and AI and helped students trace errors in their code. My training at byteXL covered software development and databases. I bring both experiences into lessons that start with a working example.",
   "djangoNote": "Learned and applied with the help of official documentation and AI assistance.",
   "sections": [
     "Home",
@@ -515,11 +574,11 @@
   },
   "ring": [
     "Python",
-    "OpenCV",
+    "FastAPI",
+    "SQL",
     "React",
-    "Node",
-    "HTML",
-    "JWT"
+    "OpenCV",
+    "TypeScript"
   ],
   "ids": [
     "home",

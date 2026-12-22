@@ -17,7 +17,12 @@ try{
  const current=async id=>{console.log(width,id);await page.waitForFunction(id=>document.querySelector('section[data-side=center]')?.id===id,id,{timeout:30000});await page.locator('#'+id).waitFor();await page.waitForTimeout(reduce?100:650)}
  const response=await page.goto(url+'#projects',{timeout:60000,waitUntil:'domcontentloaded'}); assert.ok(response.ok());assert.match(await response.text(),/type=.range./)
  await current("projects")
- assert.equal(await page.locator('.project').count(),5)
+ assert.equal(await page.locator('.project').count(),7)
+ assert.equal(await page.locator('.job').count(),6)
+ for(const [section,words] of Object.entries({projects:['Interactive Training Lab','Skycast','React & Vite'],experience:['AI Developer & Trainer','byteXL','AI with Python Trainee','Blockchain Trainee'],skills:['FastAPI','PostgreSQL','Technical training','scikit-learn']})){
+  const copy=await page.locator('#'+section).textContent()
+  for(const word of words)assert.ok(copy.includes(word),word)
+ }
  const store=page.locator('.project').first()
  assert.match(await store.innerText(),/OpenAI Codex/)
  for(const href of ["https://github.com/SUMEETKUMARMONTI/SUMEET-KI-DUKAAN","https://sumeet-ki-dukaan.onrender.com/"]) assert.equal(await store.locator('a[href="'+href+'"]').count(),1)
