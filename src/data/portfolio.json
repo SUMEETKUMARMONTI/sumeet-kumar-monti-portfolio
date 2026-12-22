@@ -174,7 +174,7 @@
     },
     {
       "id": "lab",
-      "title": "Interactive Training Lab",
+      "title": "Developer Portfolio & Interactive Training Lab",
       "problem": "How can a learner see why reducing false alarms can also increase missed detections?",
       "approach": "Built a threshold slider with Next.js and TypeScript. The chart renders with the page, so the lesson needs no extra download.",
       "result": "Learners compare precision, recall and F1 on sample data. I tested navigation and layout at four screen widths with Playwright.",
@@ -288,23 +288,6 @@
       "id": "weather",
       "image": "/weather.webp",
       "action": "Live demo"
-    },
-    {
-      "id": "legacy",
-      "title": "Developer Portfolio | React & Vite",
-      "problem": "How can visitors browse projects, skills and experience on both phones and desktops?",
-      "approach": "Built the original portfolio with reusable React components and a responsive layout using Vite and JavaScript.",
-      "result": "The original site grouped projects and experience into sections. The current Next.js portfolio adds an interactive training lab.",
-      "tags": [
-        "Web"
-      ],
-      "stack": [
-        "React",
-        "Vite",
-        "JavaScript"
-      ],
-      "demo": "https://www.linkedin.com/in/sumeetkumarmonti932003/details/projects/",
-      "action": "LinkedIn projects"
     },
     {
       "id": "api",
