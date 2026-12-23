@@ -134,6 +134,7 @@ export default function Home() {
               ))}
             </div>
             <p>{d.about}</p>
+            <p>I’m the sole developer behind each of my portfolio projects. I make the design decisions and take responsibility for the final code. I use AI tools and technical documentation to compare approaches, implement features, debug issues and improve performance.</p>
             <a className="mint" href="#experience">
               {d.sections[4]} ↗
             </a>
