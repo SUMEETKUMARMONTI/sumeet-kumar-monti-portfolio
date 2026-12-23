@@ -173,6 +173,31 @@
       "action": "Visit live store"
     },
     {
+      "title": "SkyCast 3D | Weather Forecast PWA",
+      "problem": "How can travellers compare two cities and still check a forecast when their connection drops?",
+      "approach": "Built a React dashboard with Open-Meteo APIs, interactive SVG charts and a temperature map. Debounced search and a 15-minute cache reduce repeat requests.",
+      "result": "Compare 30 hourly readings and a seven-day outlook, check air quality and UV, and reopen the last saved forecast offline. Tested with Playwright at seven screen widths.",
+      "tags": [
+        "Web"
+      ],
+      "stack": [
+        "React",
+        "JavaScript",
+        "Vite",
+        "Open-Meteo",
+        "SVG",
+        "Service Workers",
+        "Playwright",
+        "GitHub Actions"
+      ],
+      "github": "https://github.com/SUMEETKUMARMONTI/skycast-3d-weather",
+      "demo": "https://skycast-3d-weather.vercel.app",
+      "id": "weather",
+      "image": "/skycast-desktop.png",
+      "action": "Live demo",
+      "mobileImage": "/skycast-mobile.png"
+    },
+    {
       "id": "lab",
       "title": "Developer Portfolio & Interactive Training Lab",
       "problem": "How can a learner see why reducing false alarms can also increase missed detections?",
@@ -266,31 +291,6 @@
       "image": "TODO: original screenshot",
       "action": "Live demo",
       "sampleImage": "/tasks.webp"
-    },
-    {
-      "title": "SkyCast 3D | Weather Forecast PWA",
-      "problem": "How can travellers compare two cities and still check a forecast when their connection drops?",
-      "approach": "Built a React dashboard with Open-Meteo APIs, interactive SVG charts and a temperature map. Debounced search and a 15-minute cache reduce repeat requests.",
-      "result": "Compare 30 hourly readings and a seven-day outlook, check air quality and UV, and reopen the last saved forecast offline. Tested with Playwright at seven screen widths.",
-      "tags": [
-        "Web"
-      ],
-      "stack": [
-        "React",
-        "JavaScript",
-        "Vite",
-        "Open-Meteo",
-        "SVG",
-        "Service Workers",
-        "Playwright",
-        "GitHub Actions"
-      ],
-      "github": "https://github.com/SUMEETKUMARMONTI/skycast-3d-weather",
-      "demo": "https://skycast-3d-weather.vercel.app",
-      "id": "weather",
-      "image": "/skycast-desktop.png",
-      "action": "Live demo",
-      "mobileImage": "/skycast-mobile.png"
     },
     {
       "id": "api",
