@@ -268,26 +268,29 @@
       "sampleImage": "/tasks.webp"
     },
     {
-      "title": "Skycast | 3D Weather Dashboard",
-      "problem": "People need to check local conditions without scanning raw weather data.",
-      "approach": "Integrated the Weather.com API with a React and Vite dashboard that displays current conditions for a selected location.",
-      "result": "Users can compare temperature, humidity and wind for a selected location.",
+      "title": "SkyCast 3D | Weather Forecast PWA",
+      "problem": "How can travellers compare two cities and still check a forecast when their connection drops?",
+      "approach": "Built a React dashboard with Open-Meteo APIs, interactive SVG charts and a temperature map. Debounced search and a 15-minute cache reduce repeat requests.",
+      "result": "Compare 30 hourly readings and a seven-day outlook, check air quality and UV, and reopen the last saved forecast offline. Tested with Playwright at seven screen widths.",
       "tags": [
         "Web"
       ],
       "stack": [
         "React",
-        "Vite",
         "JavaScript",
-        "REST APIs",
-        "HTML",
-        "CSS"
+        "Vite",
+        "Open-Meteo",
+        "SVG",
+        "Service Workers",
+        "Playwright",
+        "GitHub Actions"
       ],
       "github": "https://github.com/SUMEETKUMARMONTI/skycast-3d-weather",
       "demo": "https://skycast-3d-weather.vercel.app",
       "id": "weather",
-      "image": "/weather.webp",
-      "action": "Live demo"
+      "image": "/skycast-desktop.png",
+      "action": "Live demo",
+      "mobileImage": "/skycast-mobile.png"
     },
     {
       "id": "api",

@@ -19,10 +19,12 @@ try{
  await current("projects")
  assert.equal(await page.locator('.project').count(),6)
  assert.equal(await page.locator('.job').count(),6)
- for(const [section,words] of Object.entries({projects:['Developer Portfolio & Interactive Training Lab','Skycast'],experience:['AI Developer & Trainer','byteXL','AI with Python Trainee','Blockchain Trainee'],skills:['FastAPI','PostgreSQL','Technical training','scikit-learn']})){
+ for(const [section,words] of Object.entries({projects:['Developer Portfolio & Interactive Training Lab','SkyCast 3D'],experience:['AI Developer & Trainer','byteXL','AI with Python Trainee','Blockchain Trainee'],skills:['FastAPI','PostgreSQL','Technical training','scikit-learn']})){
   const copy=await page.locator('#'+section).textContent()
   for(const word of words)assert.ok(copy.includes(word),word)
  }
+ const sky=page.locator('.project').filter({hasText:'SkyCast 3D'})
+ for(const href of ['/skycast-desktop.png','/skycast-mobile.png','https://skycast-3d-weather.vercel.app','https://github.com/SUMEETKUMARMONTI/skycast-3d-weather'])assert.equal(await sky.locator('a[href="'+href+'"]').count(),1)
  const store=page.locator('.project').first()
  assert.match(await store.innerText(),/OpenAI Codex/)
  for(const href of ["https://github.com/SUMEETKUMARMONTI/SUMEET-KI-DUKAAN","https://sumeet-ki-dukaan.onrender.com/"]) assert.equal(await store.locator('a[href="'+href+'"]').count(),1)

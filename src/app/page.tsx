@@ -166,6 +166,7 @@ export default function Home() {
                 {src && (
                   <a href={base + src} target="_blank" rel="noreferrer">
                     <Image
+                      style={p.mobileImage ? { objectFit: "cover", objectPosition: "top" } : undefined}
                       width={920}
                       height={490}
                       src={base + src}
@@ -234,6 +235,11 @@ export default function Home() {
                   )}
                   {known(p.github) && <a href={p.github}>GitHub ↗</a>}
                   {known(p.demo) && <a href={p.demo}>{p.action} ↗</a>}
+                  {p.mobileImage && (
+                    <a href={base + p.mobileImage} target="_blank" rel="noreferrer">
+                      Mobile screenshot ↗
+                    </a>
+                  )}
                   {known(p.notebook) && <a href={p.notebook}>Notebook ↗</a>}
                 </div>
               </article>
