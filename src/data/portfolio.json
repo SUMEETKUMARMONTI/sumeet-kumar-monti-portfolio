@@ -144,6 +144,31 @@
   ],
   "projects": [
     {
+      "id": "preppath",
+      "title": "PrepPath",
+      "image": "/preppath-preview.jpg",
+      "problem": "With only a few minutes to prepare for a placement drive, what should a fresher practise first?",
+      "approach": "I built a ten-minute check that highlights three skill gaps and suggests targeted practice. Students can pause and resume on the same device.",
+      "result": "The live browser edition works without signup. The downloadable full-stack edition includes a Java and Spring Boot API with PostgreSQL.",
+      "metrics": {
+        "AI assistance": "I used Codex to help implement the interface and test the assessment flow."
+      },
+      "tags": [
+        "Java",
+        "Full stack"
+      ],
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "PostgreSQL",
+        "React",
+        "TypeScript"
+      ],
+      "github": "https://github.com/SUMEETKUMARMONTI/sumeet-kumar-monti-portfolio/tree/main/public/preppath",
+      "demo": "https://sumeet-kumar-monti.vercel.app/preppath",
+      "action": "Try PrepPath"
+    },
+    {
       "id": "dukaan",
       "title": "SUMEET KI DUKAAN",
       "image": "/dukaan.jpg",

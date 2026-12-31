@@ -23,7 +23,16 @@
       type="font/woff2"
       crossorigin
     />
-    <title>PrepPath · Interview workspace</title>
+    <meta name="author" content="Sumeet Kumar Monti" />
+    <style>
+      .maker { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:0 22px; padding:4px 12px; background:#111c40; color:#d5def8; font:500 13px/1.5 var(--body,system-ui) }
+      .maker strong { color:white }
+      .maker a { color:#bfd7ff; font-weight:700; padding:7px 0; text-decoration:none }
+      .maker a:hover,.maker a:focus-visible { color:white; text-decoration:underline; text-underline-offset:4px }
+      body:has(.checkBox[open]) .maker { display:none }
+      @media(max-width:540px){ .maker span { width:100%; text-align:center; padding-top:4px } }
+    </style>
+    <title>PrepPath · Placement practice by Sumeet Kumar Monti</title>
     <script type="module" crossorigin src="/preppath/assets/index-DMLZkeKf.js"></script>
     <link rel="stylesheet" crossorigin href="/preppath/assets/index-DQUoG8Vz.css">
   </head>
@@ -34,6 +43,12 @@
         localStorage.theme === "dark",
       );
     </script>
+    <nav class="maker" aria-label="Creator links">
+      <span>Built by <strong>Sumeet Kumar Monti</strong></span>
+      <a href="https://www.linkedin.com/in/sumeetkumarmonti932003/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/SUMEETKUMARMONTI" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://sumeet-kumar-monti.vercel.app/" target="_blank" rel="noopener noreferrer">Portfolio ↗</a>
+    </nav>
     <div id="root"></div>
   </body>
 </html>
