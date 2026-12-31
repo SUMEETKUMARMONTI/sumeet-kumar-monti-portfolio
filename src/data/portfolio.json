@@ -1,7 +1,7 @@
 {
   "name": "Sumeet Kumar Monti",
-  "headline": "Python Backend Developer | Technical Trainer",
-  "summary": "I build REST APIs with FastAPI and PostgreSQL and teach Python through interactive examples. Try the store checkout or explore how a detection threshold changes precision and recall.",
+  "headline": "Java Backend Developer · Python Trainer",
+  "summary": "I build APIs with Spring Boot and FastAPI, and teach Python through hands-on examples. My project PrepPath helps freshers decide what to practise before an interview.",
   "contact": {
     "email": "sumeetkrm07@gmail.com",
     "GitHub": "https://github.com/SUMEETKUMARMONTI",
@@ -13,6 +13,13 @@
   "education": "B.E. in Computer Science and Engineering",
   "location": "TODO: add preferred city, remote or India",
   "skills": {
+    "Java backend": [
+      "Java",
+      "Spring Boot",
+      "Spring Security",
+      "JPA",
+      "JUnit"
+    ],
     "Python backend": [
       "Python",
       "FastAPI",
@@ -354,7 +361,7 @@
     "AI Based Speech Impairment Therapy · IGCAI · 2025"
   ],
   "roles": [
-    "Python Developer",
+    "Java Backend Developer",
     "Python Backend Developer",
     "Data Scientist (entry level)",
     "Technical Trainer / Tech Assistant"
@@ -400,7 +407,7 @@
       "C++ (STL)"
     ]
   },
-  "focus": "Open to Python backend development and technical training roles",
+  "focus": "Open to entry-level backend and EdTech roles",
   "proof": [
     {
       "id": "interncircle",
@@ -542,7 +549,7 @@
   "availability": "Open to work · 2026 CSE graduate",
   "call": "Call or WhatsApp any time",
   "roleText": [
-    "Video processing, automation and application logic.",
+    "Spring Boot APIs, SQL and automated tests for placement assessment and scoring.",
     "FastAPI, PostgreSQL transactions and API testing.",
     "Data preparation, exploration and model evaluation.",
     "Teaching Python, SQL and AI basics or supporting students, labs and technical teams."
