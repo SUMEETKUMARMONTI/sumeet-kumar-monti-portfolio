@@ -1,5 +1,5 @@
 const cacheName = "preppath-vercel-v1",
-  assets = ["/preppath/revision.html", "/preppath/revision.js", "/preppath/revision.css"];
+  assets = ["/preppath/revision", "/preppath/revision.js", "/preppath/revision.css"];
 self.oninstall = (e) =>
   e.waitUntil(caches.open(cacheName).then((c) => c.addAll(assets)));
 self.onactivate = (e) => e.waitUntil(self.clients.claim());
@@ -16,5 +16,5 @@ self.onfetch = (e) => {
       caches.match(url.pathname).then((x) => x || fetch(e.request)),
     );
   else if (e.request.mode === "navigate")
-    e.respondWith(fetch(e.request).catch(() => caches.match("/preppath/revision.html")));
+    e.respondWith(fetch(e.request).catch(() => caches.match("/preppath/revision")));
 };
