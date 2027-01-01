@@ -1,4 +1,4 @@
-const cacheName = "preppath-vercel-v1",
+const cacheName = "preppath-revision-v2",
   assets = ["/preppath/revision", "/preppath/revision.js", "/preppath/revision.css"];
 self.oninstall = (e) =>
   e.waitUntil(caches.open(cacheName).then((c) => c.addAll(assets)));

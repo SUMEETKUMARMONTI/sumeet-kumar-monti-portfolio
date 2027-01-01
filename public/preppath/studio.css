@@ -82,3 +82,33 @@ body :is(.summit,.maker) :focus-visible {outline:3px solid #ed9c21;outline-offse
   body .summit .kitGrid button {gap:8px;padding:12px}
   .summit .kitGrid button:last-child:nth-child(odd) {grid-column:1/-1}
 }
+
+/* Guest dashboard shows four weeks, the signed-in calendar spans twelve. */
+.ph .journey .heat {
+  grid-template:repeat(4,16px) / repeat(7,minmax(0,1fr));
+  grid-auto-flow:row;
+  gap:5px;
+  margin:12px 0;
+}
+.ph .journey .heat i {height:100%;border-radius:5px}
+.ph .journey>div {min-width:0}
+.ph .journey>div:nth-child(2) button {width:100%;min-height:38px}
+.ph .journey>div:nth-child(2) button+button {border-top:1px solid var(--border);border-radius:0}
+.ph .journey>div:nth-child(2) button:hover {text-decoration:underline}
+.ph .compass>details>summary {color:var(--accent)}
+.ph .compass>details:not([open]) {background:var(--paper);border-color:transparent}
+.ph .phGrid {align-items:start}
+.ph .phGrid>div {min-width:0}
+.ph .finder input {width:100%}
+.ph .finder input:focus-visible {outline-offset:0}
+.ph .finder button {background:var(--soft);color:var(--accent)}
+@media(max-width:520px) {
+  .ph .journey>div:nth-child(2) button {min-height:44px}
+  .ph .journey .heat {grid-template-rows:repeat(4,15px);gap:4px}
+  .ph .finder button {padding:8px}
+  .ph .mastery span {overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:no-preference) {
+  .ph .phCard:has(h3 + p + .phGo) h3 {animation:earned .24s ease-out}
+  @keyframes earned {from {transform:translateY(4px);color:var(--accent)}}
+}
