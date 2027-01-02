@@ -1,7 +1,21 @@
 "use client";
 import { useState } from "react";
-import { Mail, Copy, ArrowUpRight } from "lucide-react";
+import { Copy, ArrowUpRight } from "lucide-react";
 import type d from "../data/portfolio.json";
+
+export function ContactLinks({ c }: { c: typeof d.contact }) {
+  return (
+    <>
+      <a href={"mailto:" + c.email} style={{overflowWrap:"anywhere"}}>{c.email}</a>{" "}
+      <a className="btn" href={c.whatsapp} aria-label="Message Sumeet on WhatsApp" title="WhatsApp" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="currentColor">
+          <path d="M4 17A10 10 0 1 1 7 20L2 22Z" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"/>
+          <path d="M8 6.5c-.7 0-1.7 1.3-1.7 2.6 0 2.8 5 8.1 8.6 8.1 1.4 0 2.8-1.1 2.8-2.4 0-.5-2.8-1.8-3.1-1.7l-1.4 1.5a9 9 0 0 1-4-3.9l1.2-1.5-1.2-2.7Z"/>
+        </svg>
+      </a>
+    </>
+  );
+}
 
 export function LinkChip({ href, label }: { href: string; label: string }) {
   return href.startsWith("https://") ? (
@@ -27,7 +41,7 @@ export function Contact({
     <div className="grid2">
       <article className="card">
         <h3>{title}</h3>
-        <a className="primary" href={"mailto:" + c.email} aria-label="Email Sumeet" title="Email Sumeet"><Mail aria-hidden="true" /></a>{" "}
+        <ContactLinks c={c} />{" "}
         <button
           aria-label="Copy email"
           onClick={async () => {
@@ -35,7 +49,7 @@ export function Contact({
               await navigator.clipboard.writeText(c.email);
               set("Copied");
             } catch {
-              set("Use the envelope to open your email app");
+              set("Click the address to open your email app");
             }
           }}
         >

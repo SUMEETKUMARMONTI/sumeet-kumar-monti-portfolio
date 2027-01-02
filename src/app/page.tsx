@@ -7,13 +7,12 @@ import {
   Brain,
   Presentation,
   GraduationCap,
-  Mail,
   Download,
 } from "lucide-react";
 import d from "../data/portfolio.json";
 import { Deck, Ongoing } from "../components/Deck";
 import { Network, Modal, Filter, Ring, Lesson } from "../components/Islands";
-import { Contact } from "../components/Widgets";
+import { Contact, ContactLinks } from "../components/Widgets";
 import Proof from "../components/Proof";
 const base = process.env.NEXT_PUBLIC_BASE_PATH || "",
   pdf = base + "/resume.pdf";
@@ -104,7 +103,7 @@ export default function Home() {
               <a href={c.LinkedIn}>LinkedIn ↗</a>
               <a href={c.GitHub}>GitHub ↗</a>
               <a href={c.YouTube}>Think with Sumeet ↗</a>
-              <a className="btn" href={"mailto:" + c.email} aria-label="Email Sumeet" title="Email Sumeet"><Mail aria-hidden="true" /></a>
+              <ContactLinks c={c} />
             </div>
           </div>
           <div className="portrait">

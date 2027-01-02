@@ -57,8 +57,10 @@ try{
  await page.evaluate(()=>location.hash="contact");await current('contact')
  await page.waitForTimeout(700)
  await page.evaluate(()=>{window.targets=[];document.addEventListener('click',e=>{const a=e.target.closest("a");if(a){window.targets.push(a.href);e.preventDefault()}},true)})
- assert.equal(await page.locator('a[href^="tel:"],a[href*="wa.me"]').count(),0)
- await page.locator('#contact a[aria-label="Email Sumeet"]').click()
+ assert.equal(await page.locator('a[href^="tel:"]').count(),0)
+ assert.equal(await page.locator('#contact a[href^="mailto:"]').innerText(),"sumeetkrm07@gmail.com")
+ assert.equal(await page.locator('#contact a[href^="https://wa.me/"] svg').count(),1)
+ await page.locator('#contact a[href^="mailto:"]').click()
  await page.locator('#contact a[href*="youtube.com"]').click()
  assert.deepEqual(await page.evaluate(()=>window.targets),["mailto:sumeetkrm07@gmail.com","https://www.youtube.com/@thinkwithsumeetkumarmonti"])
  for(const id of ['home','about','projects','skills','experience','training','publications','contact']){
