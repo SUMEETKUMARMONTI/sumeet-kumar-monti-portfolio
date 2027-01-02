@@ -7,6 +7,7 @@ import {
   Brain,
   Presentation,
   GraduationCap,
+  Mail,
   Download,
 } from "lucide-react";
 import d from "../data/portfolio.json";
@@ -72,7 +73,7 @@ export default function Home() {
           <div className="intro">
             <p className="badge">
               <i />
-              {[d.availability, d.location, d.call].filter(known).join(" · ")}
+              {[d.availability, d.location].filter(known).join(" · ")}
             </p>
             <h1>
               {d.name.split(" ")[0]} <br />
@@ -102,8 +103,8 @@ export default function Home() {
             <div className="row socials">
               <a href={c.LinkedIn}>LinkedIn ↗</a>
               <a href={c.GitHub}>GitHub ↗</a>
-              <a href={"tel:" + c.phone}>Call ↗</a>
-              <a href={c.whatsapp}>WhatsApp ↗</a>
+              <a href={c.YouTube}>Think with Sumeet ↗</a>
+              <a className="btn" href={"mailto:" + c.email} aria-label="Email Sumeet" title="Email Sumeet"><Mail aria-hidden="true" /></a>
             </div>
           </div>
           <div className="portrait">

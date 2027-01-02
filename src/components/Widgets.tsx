@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { Copy, ArrowUpRight } from "lucide-react";
+import { Mail, Copy, ArrowUpRight } from "lucide-react";
 import type d from "../data/portfolio.json";
 
 export function LinkChip({ href, label }: { href: string; label: string }) {
@@ -27,7 +27,7 @@ export function Contact({
     <div className="grid2">
       <article className="card">
         <h3>{title}</h3>
-        <a href={"mailto:" + c.email}>{c.email}</a>{" "}
+        <a className="primary" href={"mailto:" + c.email} aria-label="Email Sumeet" title="Email Sumeet"><Mail aria-hidden="true" /></a>{" "}
         <button
           aria-label="Copy email"
           onClick={async () => {
@@ -35,23 +35,16 @@ export function Contact({
               await navigator.clipboard.writeText(c.email);
               set("Copied");
             } catch {
-              set("Select the address to copy");
+              set("Use the envelope to open your email app");
             }
           }}
         >
           <Copy />
         </button>
         <span role="status">{msg}</span>
-        <p>{line}.</p>
+        <p>{line}</p>
         <div className="row">
-          <a className="primary" href={"tel:" + c.phone}>
-            Call {c.phone}
-          </a>
-          <a className="btn" href={c.whatsapp}>
-            WhatsApp ↗
-          </a>
-        </div>
-        <div className="row">
+          <LinkChip label="Think with Sumeet" href={c.YouTube} />
           {(["LinkedIn", "GitHub"] as const).map((k) => (
             <LinkChip key={k} label={k} href={c[k]} />
           ))}
@@ -72,7 +65,7 @@ export function Contact({
               "?subject=Portfolio%20inquiry&body=" +
               encodeURIComponent(f.get("message") + "\n" + f.get("email"));
             report(
-              "Send the draft in your email app, or use the address shown.",
+              "Send the draft in your email app.",
             );
             return;
           }

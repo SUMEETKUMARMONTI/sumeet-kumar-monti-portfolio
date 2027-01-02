@@ -53,10 +53,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               name: d.name,
               jobTitle: d.headline,
               image: url + d.profile.slice(1),
-              email: d.contact.email,
-              telephone: d.contact.phone,
               url,
-              sameAs: [d.contact.GitHub, d.contact.LinkedIn],
+              sameAs: [d.contact.GitHub, d.contact.LinkedIn, d.contact.YouTube],
               knowsAbout: Object.values(d.skills).flat(),
             }).replace(/</g, "\\u003c"),
           }}

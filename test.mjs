@@ -57,8 +57,10 @@ try{
  await page.evaluate(()=>location.hash="contact");await current('contact')
  await page.waitForTimeout(700)
  await page.evaluate(()=>{window.targets=[];document.addEventListener('click',e=>{const a=e.target.closest("a");if(a){window.targets.push(a.href);e.preventDefault()}},true)})
- await page.locator('#contact a[href^="tel"]').click();await page.locator('#contact a[href^="https://wa.me"]').click()
- assert.deepEqual(await page.evaluate(()=>window.targets),["tel:+918825153510","https://wa.me/918825153510?text=Hi%20Sumeet%2C%20I%20saw%20your%20portfolio"])
+ assert.equal(await page.locator('a[href^="tel:"],a[href*="wa.me"]').count(),0)
+ await page.locator('#contact a[aria-label="Email Sumeet"]').click()
+ await page.locator('#contact a[href*="youtube.com"]').click()
+ assert.deepEqual(await page.evaluate(()=>window.targets),["mailto:sumeetkrm07@gmail.com","https://www.youtube.com/@thinkwithsumeetkumarmonti"])
  for(const id of ['home','about','projects','skills','experience','training','publications','contact']){
  await page.evaluate(id=>location.hash=id,id);await current(id);await page.waitForTimeout(reduce?60:570)
  const overflow=await page.locator('#'+id).evaluate(s=>s.scrollWidth-s.clientWidth)
