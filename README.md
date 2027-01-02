@@ -1,6 +1,6 @@
 # Sumeet Kumar Monti · Developer Portfolio
 
-**[Visit the live portfolio](https://sumeet-kumar-monti.vercel.app/)** · [Explore projects](https://sumeet-kumar-monti.vercel.app/#projects) · [Try the training lab](https://sumeet-kumar-monti.vercel.app/#training) · [View résumé](https://sumeet-kumar-monti.vercel.app/resume.pdf)
+**[Visit the live portfolio](https://sumeet-kumar-monti.vercel.app/)** · [Explore projects](https://sumeet-kumar-monti.vercel.app/#projects) · [Try the training lab](https://sumeet-kumar-monti.vercel.app/#training) · [View résumé](https://sumeet-kumar-monti.vercel.app/sumeetKumarMonti_Resume.pdf)
 
 I build Python applications and teach technical concepts through interactive examples. This portfolio brings together my work in backend development, computer vision and technical training. Each project explains the problem, the implementation and the result.
 

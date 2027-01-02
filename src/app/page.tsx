@@ -15,7 +15,7 @@ import { Network, Modal, Filter, Ring, Lesson } from "../components/Islands";
 import { Contact, ContactLinks } from "../components/Widgets";
 import Proof from "../components/Proof";
 const base = process.env.NEXT_PUBLIC_BASE_PATH || "",
-  pdf = base + "/resume.pdf";
+  pdf = base + "/sumeetKumarMonti_Resume.pdf";
 const { ui, training: t, contact: c } = d;
 const known = (s?: string) => !!s && !s.includes("TODO:");
 const ids = d.ids;
