@@ -1,7 +1,7 @@
 {
   "name": "Sumeet Kumar Monti",
   "headline": "Java Backend Developer · Python Trainer",
-  "summary": "I build APIs with Spring Boot and FastAPI, and teach Python through hands-on examples. My project PrepPath helps freshers decide what to practise before an interview.",
+  "summary": "I built PrepPath to help freshers turn a 10-minute skill check into a daily interview plan. I also build APIs with Spring Boot and FastAPI and teach Python through hands-on examples.",
   "contact": {
     "email": "sumeetkrm07@gmail.com",
     "GitHub": "https://github.com/SUMEETKUMARMONTI",
@@ -152,13 +152,13 @@
   "projects": [
     {
       "id": "preppath",
-      "title": "PrepPath",
+      "title": "PrepPath · Placement preparation",
       "image": "/preppath-preview.jpg",
-      "problem": "With only a few minutes to prepare for a placement drive, what should a fresher practise first?",
-      "approach": "I built a ten-minute check that highlights three skill gaps and suggests targeted practice. Students can pause and resume on the same device.",
-      "result": "The live browser edition works without signup. The downloadable full-stack edition includes a Java and Spring Boot API with PostgreSQL.",
+      "problem": "With a placement drive approaching, which skills should a fresher practise first?",
+      "approach": "The browser demo identifies three gaps and suggests practice without signup. In the full app, Java scores assessments and Spring AI handles mock interviews and code reviews.",
+      "result": "Students can revisit mistakes with hints and saved explanations, even when AI is offline.",
       "metrics": {
-        "AI assistance": "I used Codex to help implement the interface and test the assessment flow."
+        "Testing": "11 Java AI tests and 3 browser tests passed with simulated providers."
       },
       "tags": [
         "Java",
@@ -167,13 +167,15 @@
       "stack": [
         "Java",
         "Spring Boot",
+        "Spring AI",
         "PostgreSQL",
         "React",
         "TypeScript"
       ],
-      "github": "https://github.com/SUMEETKUMARMONTI/sumeet-kumar-monti-portfolio/tree/main/public/preppath",
+      "github": "https://github.com/SUMEETKUMARMONTI/sumeet-kumar-monti-portfolio/tree/preppath-source",
       "demo": "https://sumeet-kumar-monti.vercel.app/preppath",
-      "action": "Try PrepPath"
+      "action": "Try browser demo",
+      "mobileImage": "/preppath-mobile.jpg"
     },
     {
       "id": "dukaan",
@@ -567,7 +569,7 @@
     "Contact"
   ],
   "ui": {
-    "projects": "View projects",
+    "projects": "Explore PrepPath & projects",
     "resume": "Download résumé",
     "preview": "Preview résumé",
     "assistant": "Tech Assistant",
