@@ -1,0 +1,1 @@
+create table experiences(id bigserial primary key,uid bigint references users on delete cascade,role text not null,company text not null,interview_date date not null,advice text not null,status text not null default 'Pending');

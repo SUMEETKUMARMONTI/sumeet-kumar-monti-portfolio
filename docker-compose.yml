@@ -1,0 +1,40 @@
+x-log: &bounded
+  driver: json-file
+  options:
+    max-size: "5m"
+    max-file: "2"
+services:
+  db:
+    logging: *bounded
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: prep
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD}
+    volumes:
+      - prepdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U postgres -d prep"]
+      interval: 3s
+      timeout: 4s
+      retries: 20
+  backend:
+    logging: *bounded
+    build: ./backend
+    env_file: .env
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/prep
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET}
+    depends_on:
+      db:
+        condition: service_healthy
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+  frontend:
+    logging: *bounded
+    build: ./frontend
+    ports:
+      - "127.0.0.1:8088:80"
+    depends_on:
+      - backend
+volumes:
+  prepdata:

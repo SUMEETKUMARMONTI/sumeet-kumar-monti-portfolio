@@ -1,0 +1,398 @@
+// Original mini-rounds for practice. The first option is the answer key.
+// Presentation shuffles options. These checks never update assessment readiness.
+export type Question = [string, string, string, string, string, string];
+type Round = { title: string; goal: string; questions: Question[] };
+export const paths: { name: string; label: string; rounds: Round[] }[] = [
+  {
+    name: "SDE",
+    label: "Software engineering",
+    rounds: [
+      {
+        title: "Coding screen",
+        goal: "Choose the right data structure and reason about complexity.",
+        questions: [
+          [
+            "Arrays",
+            "Find two distinct indices whose values sum to a target in expected O(n) time. What should you maintain?",
+            "A map of seen values to indices",
+            "A sorted copy and nested loops",
+            "A running product",
+            "Check for the complement before recording the current index. That also handles duplicate values.",
+          ],
+          [
+            "Complexity",
+            "A loop starts at 1 and doubles its counter until it reaches n. How many iterations does it take asymptotically?",
+            "Θ(log n)",
+            "Θ(n)",
+            "Θ(n²)",
+            "After k iterations the counter equals 2 to the power k. Solve for the first k that reaches n.",
+          ],
+          [
+            "Graphs",
+            "Every edge costs one step. Which traversal finds the fewest hops from a single source?",
+            "Breadth-first search",
+            "Depth-first search without revisits",
+            "In-order traversal",
+            "A queue explores vertices in increasing distance from the source.",
+          ],
+        ],
+      },
+      {
+        title: "CS fundamentals",
+        goal: "Check how well you can apply OS, database and OOP concepts.",
+        questions: [
+          [
+            "DBMS",
+            "Which constraint prevents an order from referencing a nonexistent customer ID?",
+            "Foreign key",
+            "Unique order ID",
+            "Non-null order date",
+            "A foreign key enforces the relationship between the order and the referenced customer.",
+          ],
+          [
+            "OS",
+            "Two threads read 10, increment and both write 11. What prevents this lost update?",
+            "An atomic increment",
+            "A longer sleep",
+            "A volatile read alone",
+            "The entire read, modify and write sequence must be atomic.",
+          ],
+          [
+            "OOP",
+            "Checkout should support new payment providers without changing checkout logic. Which design fits?",
+            "Inject a payment interface",
+            "Switch on every bank name",
+            "Extend checkout for every currency",
+            "Each provider implements the contract. Checkout depends only on that contract.",
+          ],
+        ],
+      },
+      {
+        title: "System design",
+        goal: "Practise explaining trade-offs in backend services.",
+        questions: [
+          [
+            "Reliability",
+            "An order request times out after it may have committed. What makes a retry safe?",
+            "An atomically stored idempotency key",
+            "A fresh order ID on every retry",
+            "An extra client-side timeout",
+            "Store the result with a unique key scoped to the customer so repeated requests can return that result.",
+          ],
+          [
+            "Caching",
+            "A product price must never be stale at checkout. Which approach best meets that requirement?",
+            "Revalidate the price against the source of truth at purchase",
+            "Use a one-hour browser cache",
+            "Trust the amount in the cart URL",
+            "Recheck the authoritative price as part of the purchase transaction.",
+          ],
+          [
+            "Scaling",
+            "A report takes several minutes. How can a web API acknowledge it quickly and let clients track completion?",
+            "Queue a job and return a status URL",
+            "Keep retrying on every page refresh",
+            "Block the browser until all reports finish",
+            "Return a job identifier after durable enqueueing and expose status for polling.",
+          ],
+        ],
+      },
+      {
+        title: "Project defence",
+        goal: "Back up your project claims with evidence.",
+        questions: [
+          [
+            "Measurement",
+            "Which evidence best supports a claim that an index sped up search?",
+            "Before and after timings on the same dataset and query mix",
+            "The number of tables",
+            "A screenshot of the code",
+            "Control the workload, compare latency distributions and inspect execution plans.",
+          ],
+          [
+            "Testing",
+            "A bug only appears when a transaction rolls back. Which test verifies the fix most directly?",
+            "An integration test against the target database",
+            "A screenshot test",
+            "A mocked repository returning success",
+            "Force the failure and inspect committed state from a new transaction.",
+          ],
+          [
+            "Ownership",
+            "Asked what you personally built, which answer is most useful?",
+            "Explain one decision you owned, alternatives and its result",
+            "List all team members",
+            "Read every dependency name",
+            "A concrete trade-off and reproducible outcome demonstrate your contribution.",
+          ],
+        ],
+      },
+    ],
+  },
+  {
+    name: "Mass hiring",
+    label: "Campus recruitment",
+    rounds: [
+      {
+        title: "Quantitative",
+        goal: "Work on speed and accuracy with common aptitude problems.",
+        questions: [
+          [
+            "Percentages",
+            "A ₹1,000 item goes up 20% and then down 20%. What is the final price?",
+            "₹960",
+            "₹1,000",
+            "₹980",
+            "Multiply 1,000 by 1.2 and then by 0.8. The discount applies to ₹1,200.",
+          ],
+          [
+            "Time and work",
+            "A finishes a task in 12 days and B in 6 days. At constant rates, how long together?",
+            "4 days",
+            "9 days",
+            "3 days",
+            "Their combined rate is 1/12 + 1/6 = 1/4 of the task each day.",
+          ],
+          [
+            "Ratios",
+            "A batch has 84 students. The ratio of selected to unselected students is 3 to 4. How many were selected?",
+            "36",
+            "48",
+            "28",
+            "There are seven equal parts of 12. Three parts give 36.",
+          ],
+        ],
+      },
+      {
+        title: "Reasoning",
+        goal: "Spot patterns and separate facts from assumptions.",
+        questions: [
+          [
+            "Series",
+            "Each term is twice the previous term plus one. Complete 3, 7, 15, 31, …",
+            "63",
+            "62",
+            "65",
+            "Multiply 31 by two and add one.",
+          ],
+          [
+            "Logic",
+            "All interns are trainees. Some trainees are mentors. What must follow?",
+            "Every intern is a trainee",
+            "Some interns are mentors",
+            "Every mentor is an intern",
+            "The trainee mentors could all be outside the intern group.",
+          ],
+          [
+            "Directions",
+            "Walk 6 km north, 8 km east and 6 km south. Where are you relative to the start?",
+            "8 km east",
+            "8 km west",
+            "20 km north",
+            "The two vertical movements cancel. Only the eastward displacement remains.",
+          ],
+        ],
+      },
+      {
+        title: "Verbal ability",
+        goal: "Practise grammar and clear workplace writing.",
+        questions: [
+          [
+            "Agreement",
+            "Choose the correct sentence.",
+            "Each of the candidates has a laptop.",
+            "Each of the candidates have a laptop.",
+            "Each of the candidates having a laptop.",
+            "The subject is the singular word each, so use has.",
+          ],
+          [
+            "Clarity",
+            "Which email request gives a clear action and deadline?",
+            "Please send the test report by 3 pm IST today.",
+            "Do the needful soon.",
+            "Any updates?",
+            "State the deliverable, action and time zone so the recipient knows what is expected.",
+          ],
+          [
+            "Comprehension",
+            "Only candidates who passed the written test were interviewed. Dev was interviewed. What follows?",
+            "Dev passed the written test",
+            "Dev received an offer",
+            "Everyone who passed was interviewed",
+            "Passing was necessary for the interview. An offer is not implied.",
+          ],
+        ],
+      },
+      {
+        title: "Pseudocode",
+        goal: "Trace loops, conditions and arrays before coding.",
+        questions: [
+          [
+            "Loops",
+            "Start with s = 0. For i from 1 through 5, add i to s only if i is odd. What is s?",
+            "9",
+            "6",
+            "15",
+            "The odd values in the inclusive range are 1, 3 and 5. Their sum is 9.",
+          ],
+          [
+            "Arrays",
+            "With zero-based indexing, a = [2, 0, 1]. What is a[a[0]]?",
+            "1",
+            "2",
+            "0",
+            "The inner lookup returns 2. The element at index 2 is 1.",
+          ],
+          [
+            "Conditions",
+            "x starts at 7. While x > 1, subtract 2. How many times does the loop run?",
+            "3",
+            "4",
+            "2",
+            "The values after each iteration are 5, 3 and 1. The next condition is false.",
+          ],
+        ],
+      },
+    ],
+  },
+  {
+    name: "IT support",
+    label: "Service desk & operations",
+    rounds: [
+      {
+        title: "Networking",
+        goal: "Diagnose connectivity issues from reported symptoms.",
+        questions: [
+          [
+            "DNS",
+            "A service responds at its IP address, but the hostname cannot be resolved. What should you check first?",
+            "DNS records and resolver settings",
+            "Monitor brightness",
+            "Printer drivers",
+            "Resolution maps hostnames to addresses. Check the configured resolver and the record.",
+          ],
+          [
+            "DHCP",
+            "A workstation configured for automatic IPv4 has a 169.254.x.x address and no default gateway. What should you investigate?",
+            "DHCP lease availability",
+            "Screen resolution",
+            "A browser bookmark",
+            "A link-local fallback commonly means the host failed to obtain a DHCP lease.",
+          ],
+          [
+            "HTTP",
+            "The server responds with HTTP 503. Which description fits?",
+            "Service unavailable",
+            "Permanent redirect",
+            "Request succeeded",
+            "A 503 typically indicates temporary overload or maintenance. Check service health.",
+          ],
+        ],
+      },
+      {
+        title: "Troubleshooting",
+        goal: "Choose low-risk first steps and isolate the cause.",
+        questions: [
+          [
+            "Storage",
+            "An app reports no space left on a Linux volume. What checks filesystem space usage?",
+            "df -h",
+            "pwd",
+            "whoami",
+            "df reports capacity, used and available space. Check inode counts too if space looks sufficient.",
+          ],
+          [
+            "Scope",
+            "One employee cannot print, while colleagues can use the same printer. Where do you start?",
+            "Inspect the affected workstation and its print queue",
+            "Replace the shared printer",
+            "Restart every office computer",
+            "Isolate what differs for the affected user before disrupting others.",
+          ],
+          [
+            "Performance",
+            "A laptop becomes slow during a video call. What gives useful evidence first?",
+            "Observe CPU, memory and network usage during a call",
+            "Replace the keyboard",
+            "Reinstall the OS immediately",
+            "Measure the bottleneck under the reported conditions before making changes.",
+          ],
+        ],
+      },
+      {
+        title: "Data & SQL",
+        goal: "Interpret ticket reports and query operational data.",
+        questions: [
+          [
+            "Filtering",
+            "Which SQL predicate selects tickets that have no closed_at timestamp?",
+            "closed_at IS NULL",
+            "closed_at = NULL",
+            "closed_at = 0",
+            "SQL equality against NULL is unknown. Use IS NULL.",
+          ],
+          [
+            "Aggregation",
+            "Which clause groups ticket counts by team?",
+            "GROUP BY team",
+            "ORDER BY team",
+            "LIMIT 1",
+            "Use SELECT team, COUNT(*) FROM tickets GROUP BY team.",
+          ],
+          [
+            "Metrics",
+            "18 of 24 incidents met the response target. What percentage met it?",
+            "75%",
+            "80%",
+            "60%",
+            "Divide 18 by 24 and multiply by 100.",
+          ],
+        ],
+      },
+      {
+        title: "Ticket handling",
+        goal: "Prioritise incidents and communicate clearly.",
+        questions: [
+          [
+            "Priority",
+            "Which issue usually takes priority under an impact and urgency policy?",
+            "Payroll unavailable for all staff on payday",
+            "One user requests a new wallpaper",
+            "A future training request",
+            "A widespread time-critical service failure has high impact and urgency.",
+          ],
+          [
+            "Escalation",
+            "What should accompany an unresolved ticket sent to the next team?",
+            "Impact, timestamps, redacted errors and steps already tried",
+            "Only the word urgent",
+            "The user’s password",
+            "A clear handover prevents duplicate work. Never include secrets.",
+          ],
+          [
+            "Communication",
+            "An outage has no confirmed resolution time. Which update is responsible?",
+            "Describe impact and give the next update time",
+            "Promise a fix in ten minutes",
+            "Wait silently until everything works",
+            "Communicate confirmed facts and a realistic update schedule.",
+          ],
+        ],
+      },
+    ],
+  },
+];
+// Stable public reporting IDs. Append new questions without reordering this bank.
+export const roundBank = paths
+  .flatMap((p) => p.rounds.flatMap((r) => r.questions))
+  .map(([topic, prompt, answer, b, c, why], i) => ({
+    question: {
+      id: 1001 + i,
+      topic,
+      prompt,
+      options: [answer, b, c],
+      reviewed: "2026-12-29",
+    },
+    correct: 0,
+    why,
+  }));

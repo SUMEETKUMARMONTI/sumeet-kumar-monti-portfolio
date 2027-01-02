@@ -1,0 +1,31 @@
+Skill,Topic,Level,Prompt,Options,Answer,Explanation
+Reasoning,Series,Easy,"Continue the simplest pattern [3, 5, 9, 15] ...",22 | 28 | 23 | 25,23,Add successive even numbers starting with two.
+Reasoning,Series,Easy,"Continue the simplest pattern [4, 8, 16, 32] ...",69 | 66 | 64 | 63,64,Double each term.
+Reasoning,Series,Easy,"Continue the simplest pattern [5, 10, 15, 20] ...",24 | 27 | 30 | 25,25,Add 5 each time.
+Reasoning,Series,Easy,"Continue the simplest pattern [6, 7, 10, 15] ...",27 | 24 | 21 | 22,22,Add successive odd numbers starting with one.
+Reasoning,Series,Easy,"Continue the simplest pattern [7, 21, 63, 189] ...",567 | 566 | 572 | 569,567,Triple each term.
+Reasoning,Series,Easy,"Continue the simplest pattern [8, 10, 14, 20] ...",30 | 33 | 27 | 28,28,Add successive even numbers starting with two.
+Reasoning,Series,Easy,"Continue the simplest pattern [9, 18, 36, 72] ...",149 | 143 | 146 | 144,144,Double each term.
+Reasoning,Series,Easy,"Continue the simplest pattern [10, 20, 30, 40] ...",55 | 50 | 52 | 49,50,Add 10 each time.
+Reasoning,Series,Easy,"Continue the simplest pattern [11, 12, 15, 20] ...",29 | 26 | 27 | 32,27,Add successive odd numbers starting with one.
+Reasoning,Series,Easy,"Continue the simplest pattern [12, 36, 108, 324] ...",972 | 974 | 971 | 977,972,Triple each term.
+Reasoning,Series,Medium,"Continue the simplest pattern [13, 15, 19, 25] ...",32 | 38 | 33 | 35,33,Add successive even numbers starting with two.
+Reasoning,Series,Medium,"Continue the simplest pattern [14, 28, 56, 112] ...",223 | 224 | 229 | 226,224,Double each term.
+Reasoning,Series,Medium,"Continue the simplest pattern [15, 30, 45, 60] ...",74 | 75 | 77 | 80,75,Add 15 each time.
+Reasoning,Series,Medium,"Continue the simplest pattern [16, 17, 20, 25] ...",32 | 31 | 34 | 37,32,Add successive odd numbers starting with one.
+Reasoning,Series,Medium,"Continue the simplest pattern [17, 51, 153, 459] ...",1376 | 1377 | 1379 | 1382,1377,Triple each term.
+Reasoning,Series,Medium,"Continue the simplest pattern [18, 20, 24, 30] ...",37 | 43 | 38 | 40,38,Add successive even numbers starting with two.
+Reasoning,Series,Medium,"Continue the simplest pattern [19, 38, 76, 152] ...",303 | 309 | 304 | 306,304,Double each term.
+Reasoning,Series,Medium,"Continue the simplest pattern [20, 40, 60, 80] ...",99 | 102 | 100 | 105,100,Add 20 each time.
+Reasoning,Series,Medium,"Continue the simplest pattern [21, 22, 25, 30] ...",39 | 37 | 36 | 42,37,Add successive odd numbers starting with one.
+Reasoning,Series,Medium,"Continue the simplest pattern [22, 66, 198, 594] ...",1782 | 1787 | 1781 | 1784,1782,Triple each term.
+Reasoning,Series,Hard,"Continue the simplest pattern [23, 25, 29, 35] ...",45 | 42 | 48 | 43,43,Add successive even numbers starting with two.
+Reasoning,Series,Hard,"Continue the simplest pattern [24, 48, 96, 192] ...",389 | 384 | 386 | 383,384,Double each term.
+Reasoning,Series,Hard,"Continue the simplest pattern [25, 50, 75, 100] ...",130 | 127 | 124 | 125,125,Add 25 each time.
+Reasoning,Series,Hard,"Continue the simplest pattern [26, 27, 30, 35] ...",44 | 41 | 47 | 42,42,Add successive odd numbers starting with one.
+Reasoning,Series,Hard,"Continue the simplest pattern [27, 81, 243, 729] ...",2186 | 2187 | 2189 | 2192,2187,Triple each term.
+Reasoning,Series,Hard,"Continue the simplest pattern [28, 30, 34, 40] ...",48 | 50 | 47 | 53,48,Add successive even numbers starting with two.
+Reasoning,Series,Hard,"Continue the simplest pattern [29, 58, 116, 232] ...",464 | 466 | 463 | 469,464,Double each term.
+Reasoning,Series,Hard,"Continue the simplest pattern [30, 60, 90, 120] ...",155 | 150 | 149 | 152,150,Add 30 each time.
+Reasoning,Series,Hard,"Continue the simplest pattern [31, 32, 35, 40] ...",46 | 49 | 52 | 47,47,Add successive odd numbers starting with one.
+Reasoning,Series,Hard,"Continue the simplest pattern [32, 96, 288, 864] ...",2594 | 2597 | 2592 | 2591,2592,Triple each term.

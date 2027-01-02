@@ -1,0 +1,8 @@
+.env
+target/
+dist/
+node_modules/
+test-results/
+*.log
+scripts/__pycache__/
+frontend/practice-dist/

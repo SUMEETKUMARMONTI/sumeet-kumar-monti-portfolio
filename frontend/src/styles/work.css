@@ -1,0 +1,230 @@
+.pulse {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.pulse .panel {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  justify-content: flex-start;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: var(--dim);
+  padding: 1.1rem;
+}
+.pulse strong {
+  display: block;
+  color: var(--text);
+  font: 750 1.15rem/1.5 var(--heading);
+}
+.pulse svg {
+  flex: none;
+  color: var(--accent);
+}
+.pulse svg[viewBox="0 0 80 80"] {
+  width: 74px;
+  height: 74px;
+}
+@media (max-width: 1100px) {
+  .pulse {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}
+.shell:has(.exam) {
+  display: block;
+}
+.shell:has(.exam) :is(aside, .dock, .topbar) {
+  display: none;
+}
+.exam,
+.exam * {
+  transition: none !important;
+  animation: none !important;
+}
+.exam {
+  max-width: 850px;
+  margin: auto;
+}
+.examhead {
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  z-index: 10;
+  padding: 0.75rem 0;
+  flex-wrap: wrap;
+}
+.examhead b {
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+  display: flex;
+  gap: 0.5rem;
+}
+.examhead h2 {
+  font-size: 1rem;
+  margin: 0;
+}
+.exam .quick {
+  padding: 1rem;
+  border: 1px solid var(--border);
+  justify-content: flex-start;
+  text-align: left;
+  white-space: normal;
+}
+.exam .quick.active {
+  border-color: var(--accent);
+  background: var(--soft);
+}
+.palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+.palette button {
+  width: 44px;
+}
+.gapline {
+  margin-bottom: 1rem;
+}
+.gapline > div:last-child {
+  position: relative;
+  height: 9px;
+  background: var(--soft);
+  border-radius: 9px;
+  margin-top: 6px;
+}
+.gapline > div:last-child div {
+  height: 100%;
+  background: var(--series);
+  border-radius: 9px;
+}
+.gapline i {
+  position: absolute;
+  top: -3px;
+  height: 15px;
+  width: 3px;
+  background: var(--comparison);
+}
+@media (max-width: 530px) {
+  .exam .between,
+  .gapline .between {
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .exam button {
+    padding: 0.65rem;
+  }
+  .examhead h2 {
+    width: 100%;
+  }
+}
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  align-items: center;
+  gap: 0.75rem;
+}
+.filters select {
+  width: 100%;
+}
+.path li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+.path li:not(:last-child):after {
+  content: "";
+  position: absolute;
+  left: 17px;
+  top: 50%;
+  height: 100%;
+  border-left: 2px solid var(--border);
+}
+.path li > svg {
+  background: var(--soft);
+  color: var(--accent);
+  padding: 8px;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  z-index: 1;
+  flex: none;
+}
+.path li div {
+  flex: 1;
+}
+.path p {
+  margin: 0;
+  font-size: 0.88rem;
+}
+.bubble pre {
+  background: var(--bg);
+  padding: 1rem;
+  overflow: auto;
+  color: var(--text);
+}
+.hljs-keyword,
+.hljs-title,
+.hljs-built_in {
+  color: var(--accent);
+  font-weight: bold;
+}
+.hljs-string,
+.hljs-number {
+  color: var(--danger);
+}
+.exam:has(.lab) {
+  max-width: 1300px;
+}
+.lab h2 {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+.lab .monaco-editor * {
+  overflow-wrap: normal;
+}
+@media (min-width: 850px) {
+  .lab {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 1.5rem;
+  }
+}
+@media (max-width: 540px) {
+  .path li {
+    gap: 0.4rem;
+  }
+  .path button {
+    padding: 0.55rem;
+  }
+  .panel .row {
+    flex-wrap: wrap;
+  }
+}
+.milestone {
+  color: var(--accent);
+  background: var(--soft);
+  border-radius: var(--radius);
+  padding: 0.75rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .milestone {
+    animation: arrive 240ms ease-out;
+  }
+  @keyframes arrive {
+    from {
+      opacity: 0;
+      transform: translateY(5px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

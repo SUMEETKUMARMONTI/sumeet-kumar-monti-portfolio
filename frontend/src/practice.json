@@ -1,0 +1,584 @@
+{
+  "bank": {
+    "1": {
+      "question": {
+        "id": 1,
+        "topic": "Aptitude",
+        "prompt": "A ₹24,000 monthly stipend rises by 12.5%. What is the new stipend?",
+        "options": [
+          "₹25,200",
+          "₹27,000",
+          "₹28,000"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 1,
+      "explanation": "12.5% is one eighth. Add ₹3,000 to ₹24,000."
+    },
+    "2": {
+      "question": {
+        "id": 2,
+        "topic": "Aptitude",
+        "prompt": "Three identical machines process 90 forms in 5 minutes. How many can two process in 10 minutes at the same rate?",
+        "options": [
+          "120",
+          "60",
+          "180"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 0,
+      "explanation": "Each processes 90 ÷ 15 = 6 forms per minute. Two process 6 × 2 × 10."
+    },
+    "3": {
+      "question": {
+        "id": 3,
+        "topic": "Reasoning",
+        "prompt": "Asha presents before Bilal. Charu presents after Bilal. Who presents second among these three?",
+        "options": [
+          "Asha",
+          "Charu",
+          "Bilal"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 2,
+      "explanation": "The only order is Asha, Bilal, Charu."
+    },
+    "4": {
+      "question": {
+        "id": 4,
+        "topic": "Reasoning",
+        "prompt": "Every shortlisted candidate took a test. Ria took the test. What follows?",
+        "options": [
+          "Ria was shortlisted",
+          "Her shortlist status is unknown",
+          "Ria was rejected"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 1,
+      "explanation": "Taking the test is necessary but may not be sufficient."
+    },
+    "5": {
+      "question": {
+        "id": 5,
+        "topic": "Verbal ability",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "The list of issues is ready.",
+          "The list of issues are ready.",
+          "The list of issues be ready."
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 0,
+      "explanation": "The singular subject is list, so use is."
+    },
+    "6": {
+      "question": {
+        "id": 6,
+        "topic": "Verbal ability",
+        "prompt": "The patch reduced latency but increased memory usage. Which summary preserves the meaning?",
+        "options": [
+          "Both measures improved",
+          "The patch used less memory",
+          "Responses became faster at a memory cost"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 2,
+      "explanation": "Lower latency means faster responses. The memory requirement grew."
+    },
+    "7": {
+      "question": {
+        "id": 7,
+        "topic": "Programming",
+        "prompt": "Set n to 2. Repeat n = 2 × n + 1 three times. What is n?",
+        "options": [
+          "17",
+          "23",
+          "15"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 1,
+      "explanation": "The consecutive values are 5, 11 and 23."
+    },
+    "8": {
+      "question": {
+        "id": 8,
+        "topic": "Programming",
+        "prompt": "In a zero-based array of length 8, which index points to the final item?",
+        "options": [
+          "7",
+          "8",
+          "9"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 0,
+      "explanation": "Indices run from 0 through length minus one."
+    },
+    "17": {
+      "question": {
+        "id": 17,
+        "topic": "DSA",
+        "prompt": "Which structure processes tasks in arrival order?",
+        "options": [
+          "A FIFO queue",
+          "A stack",
+          "A max heap by task cost"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 0,
+      "explanation": "The oldest entry leaves a first-in, first-out queue first."
+    },
+    "18": {
+      "question": {
+        "id": 18,
+        "topic": "DSA",
+        "prompt": "A sorted array has 1,024 distinct entries. After three exact halvings, how many candidates remain?",
+        "options": [
+          "256",
+          "64",
+          "128"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 2,
+      "explanation": "Divide 1,024 by 2 three times to obtain 128."
+    },
+    "19": {
+      "question": {
+        "id": 19,
+        "topic": "Java",
+        "prompt": "In Java, what is the value of 11 / 4 when both operands are int?",
+        "options": [
+          "2.75",
+          "2",
+          "3"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 1,
+      "explanation": "Java integer division truncates toward zero."
+    },
+    "20": {
+      "question": {
+        "id": 20,
+        "topic": "Java",
+        "prompt": "Which Java collection contract excludes duplicate elements?",
+        "options": [
+          "List",
+          "Queue",
+          "Set"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 2,
+      "explanation": "A Set contains no duplicate elements."
+    },
+    "23": {
+      "question": {
+        "id": 23,
+        "topic": "Web development",
+        "prompt": "Which browser API sends an HTTP request and returns a Promise?",
+        "options": [
+          "JSON.parse",
+          "fetch",
+          "querySelector"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 1,
+      "explanation": "fetch returns a Promise that resolves to a Response on an HTTP response."
+    },
+    "24": {
+      "question": {
+        "id": 24,
+        "topic": "Web development",
+        "prompt": "What is the main purpose of a stable key in a React list?",
+        "options": [
+          "Encrypt data",
+          "Set the visual order",
+          "Identify the same item across renders"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 2,
+      "explanation": "Keys help React match list items as they move, appear or disappear."
+    },
+    "21": {
+      "question": {
+        "id": 21,
+        "topic": "Python",
+        "prompt": "What does len({2, 2, 3}) return in Python?",
+        "options": [
+          "2",
+          "3",
+          "1"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 0,
+      "explanation": "A set retains only the distinct values 2 and 3."
+    },
+    "22": {
+      "question": {
+        "id": 22,
+        "topic": "Python",
+        "prompt": "What is [4, 6, 8, 10][1:3] in Python?",
+        "options": [
+          "[4, 6]",
+          "[6, 8]",
+          "[6, 8, 10]"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 1,
+      "explanation": "Index 1 is included and index 3 excluded."
+    },
+    "9": {
+      "question": {
+        "id": 9,
+        "topic": "SQL",
+        "prompt": "A column has values 4, NULL, 4 and 9. What does COUNT(DISTINCT column_name) return?",
+        "options": [
+          "4",
+          "3",
+          "2"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 2,
+      "explanation": "COUNT ignores NULL. DISTINCT keeps one 4 and one 9."
+    },
+    "10": {
+      "question": {
+        "id": 10,
+        "topic": "SQL",
+        "prompt": "Which clause filters grouped results to teams with at least five members?",
+        "options": [
+          "WHERE COUNT(*) >= 5",
+          "HAVING COUNT(*) >= 5",
+          "ORDER BY COUNT(*)"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 1,
+      "explanation": "HAVING applies a condition after grouping."
+    },
+    "11": {
+      "question": {
+        "id": 11,
+        "topic": "OOP",
+        "prompt": "Which change best protects an account balance from invalid direct updates?",
+        "options": [
+          "Public writable field",
+          "Private field with validated operations",
+          "Public global variable"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 1,
+      "explanation": "Encapsulation lets operations enforce the balance rules."
+    },
+    "12": {
+      "question": {
+        "id": 12,
+        "topic": "OOP",
+        "prompt": "Several unrelated classes must support exporting a file. What expresses the shared operation without requiring a shared implementation?",
+        "options": [
+          "An interface declaring export",
+          "A global file name",
+          "A database index"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 0,
+      "explanation": "An interface specifies behaviour that each class can implement differently."
+    },
+    "13": {
+      "question": {
+        "id": 13,
+        "topic": "APIs",
+        "prompt": "An API has finished creating a new resource. Which HTTP status specifically means Created?",
+        "options": [
+          "204",
+          "202",
+          "201"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 2,
+      "explanation": "201 means Created. 202 means Accepted and 204 means No Content."
+    },
+    "14": {
+      "question": {
+        "id": 14,
+        "topic": "APIs",
+        "prompt": "Which HTTP method is intended for retrieving a resource without changing its state?",
+        "options": [
+          "GET",
+          "POST",
+          "PATCH"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 0,
+      "explanation": "GET has safe retrieval semantics. POST and PATCH can change state."
+    },
+    "15": {
+      "question": {
+        "id": 15,
+        "topic": "Debugging",
+        "prompt": "A previously passing test fails on a specific input. What makes the failure reproducible?",
+        "options": [
+          "A screenshot of the IDE",
+          "A minimal test with the input and expected output",
+          "Removing the assertion"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 1,
+      "explanation": "A small repeatable case helps isolate the cause and guards against regression."
+    },
+    "16": {
+      "question": {
+        "id": 16,
+        "topic": "Debugging",
+        "prompt": "Which measurement directly checks whether a change reduced p95 response time?",
+        "options": [
+          "Lines of code",
+          "Build size",
+          "Before and after p95 under the same workload"
+        ],
+        "reviewed": "2026-12-29"
+      },
+      "correct": 2,
+      "explanation": "Compare the same percentile and workload to isolate the effect."
+    }
+  },
+  "sets": {
+    "Mass hiring/SDE": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      17,
+      18
+    ],
+    "Mass hiring/Java Developer": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      19,
+      20
+    ],
+    "Mass hiring/Full Stack Developer": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      23,
+      24
+    ],
+    "Mass hiring/Python Developer": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      21,
+      22
+    ],
+    "Service-based/SDE": [
+      9,
+      10,
+      7,
+      8,
+      11,
+      12,
+      5,
+      6,
+      17,
+      18
+    ],
+    "Service-based/Java Developer": [
+      9,
+      10,
+      7,
+      8,
+      11,
+      12,
+      5,
+      6,
+      19,
+      20
+    ],
+    "Service-based/Full Stack Developer": [
+      9,
+      10,
+      7,
+      8,
+      11,
+      12,
+      5,
+      6,
+      23,
+      24
+    ],
+    "Service-based/Python Developer": [
+      9,
+      10,
+      7,
+      8,
+      11,
+      12,
+      5,
+      6,
+      21,
+      22
+    ],
+    "Startup/SDE": [
+      13,
+      14,
+      15,
+      16,
+      9,
+      10,
+      7,
+      8,
+      17,
+      18
+    ],
+    "Startup/Java Developer": [
+      13,
+      14,
+      15,
+      16,
+      9,
+      10,
+      7,
+      8,
+      19,
+      20
+    ],
+    "Startup/Full Stack Developer": [
+      13,
+      14,
+      15,
+      16,
+      9,
+      10,
+      7,
+      8,
+      23,
+      24
+    ],
+    "Startup/Python Developer": [
+      13,
+      14,
+      15,
+      16,
+      9,
+      10,
+      7,
+      8,
+      21,
+      22
+    ]
+  },
+  "drills": {
+    "Aptitude": {
+      "topic": "Aptitude",
+      "missed": 2,
+      "exercise": "A ₹20,000 stipend rises 15%. Find the increase and new amount.",
+      "solution": "₹3,000 more, giving ₹23,000. Multiply the original by 0.15 first."
+    },
+    "Reasoning": {
+      "topic": "Reasoning",
+      "missed": 2,
+      "exercise": "All selected applicants submitted a CV. Anil did not submit one. Could he be selected?",
+      "solution": "No. A required condition is missing."
+    },
+    "Verbal ability": {
+      "topic": "Verbal ability",
+      "missed": 2,
+      "exercise": "Correct this sentence and identify the subject. The bundle of files are missing.",
+      "solution": "The bundle of files is missing. Bundle is singular."
+    },
+    "Programming": {
+      "topic": "Programming",
+      "missed": 2,
+      "exercise": "Starting at 1, apply n = 3 × n − 1 three times. Write each value.",
+      "solution": "2, 5, 14. Use the previous result each time."
+    },
+    "DSA": {
+      "topic": "DSA",
+      "missed": 2,
+      "exercise": "Enqueue A and B, dequeue once, then enqueue C. What leaves next?",
+      "solution": "B. A left first and C joined behind B."
+    },
+    "Java": {
+      "topic": "Java",
+      "missed": 2,
+      "exercise": "Evaluate 17 / 5 and 17 % 5 for Java ints.",
+      "solution": "3 and 2. The quotient is truncated and 2 is the remainder."
+    },
+    "Web development": {
+      "topic": "Web development",
+      "missed": 2,
+      "exercise": "Why can an array index be a bad key for a sortable list?",
+      "solution": "Sorting changes positions. Use a stable item ID so state follows the item."
+    },
+    "Python": {
+      "topic": "Python",
+      "missed": 2,
+      "exercise": "Predict list(range(5))[1:4].",
+      "solution": "[1, 2, 3]. The stop index is excluded."
+    },
+    "SQL": {
+      "topic": "SQL",
+      "missed": 2,
+      "exercise": "Write a query to list team IDs with more than two employees in staff.",
+      "solution": "SELECT team_id FROM staff GROUP BY team_id HAVING COUNT(*) > 2"
+    },
+    "OOP": {
+      "topic": "OOP",
+      "missed": 2,
+      "exercise": "How would you prevent a wallet from accepting a negative deposit?",
+      "solution": "Keep the balance private and reject non-positive values in the deposit operation."
+    },
+    "APIs": {
+      "topic": "APIs",
+      "missed": 2,
+      "exercise": "Choose methods to read and partially update a profile.",
+      "solution": "GET retrieves the profile. PATCH applies a partial update."
+    },
+    "Debugging": {
+      "topic": "Debugging",
+      "missed": 2,
+      "exercise": "A checkout fails only with an empty cart. What should a regression test assert?",
+      "solution": "Use an empty cart and verify the specified validation response and that no order was created."
+    }
+  }
+}

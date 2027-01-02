@@ -1,0 +1,62 @@
+Skill,Topic,Level,Prompt,Options,Answer,Explanation
+SQL,Count rows,Easy,"SQLite · Count rows. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 4",,Passed,Reference query — select count(*) from scores
+SQL,Sum all points,Easy,"SQLite · Sum all points. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 40",,Passed,Reference query — select sum(points) from scores
+SQL,Return the smallest points value,Easy,"SQLite · Return the smallest points value. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 0",,Passed,Reference query — select min(points) from scores
+SQL,Return the highest points value,Easy,"SQLite · Return the highest points value. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 15",,Passed,Reference query — select max(points) from scores
+SQL,Count distinct teams,Easy,"SQLite · Count distinct teams. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 2",,Passed,Reference query — select count(distinct team) from scores
+SQL,Count distinct point totals,Easy,"SQLite · Count distinct point totals. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 3",,Passed,Reference query — select count(distinct points) from scores
+SQL,Count scores strictly above 10,Easy,"SQLite · Count scores strictly above 10. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 2",,Passed,Reference query — select count(*) from scores where points>10
+SQL,Sum points for team A,Easy,"SQLite · Sum points for team A. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 25",,Passed,Reference query — select sum(points) from scores where team='A'
+SQL,Count zero scores,Easy,"SQLite · Count zero scores. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 1",,Passed,Reference query — select count(*) from scores where points=0
+SQL,Return the smallest id in team B,Easy,"SQLite · Return the smallest id in team B. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 2",,Passed,Reference query — select min(id) from scores where team='B'
+SQL,List ids in ascending order,Medium,"SQLite · List ids in ascending order. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 1
+2
+3
+4",,Passed,Reference query — select id from scores order by id
+SQL,List team names once each alphabetically,Medium,"SQLite · List team names once each alphabetically. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output A
+B",,Passed,Reference query — select distinct team from scores order by team
+SQL,List points descending including duplicates,Medium,"SQLite · List points descending including duplicates. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 15
+15
+10
+0",,Passed,Reference query — select points from scores order by points desc
+SQL,List top two ids by points descending then id ascending,Medium,"SQLite · List top two ids by points descending then id ascending. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 2
+3",,Passed,"Reference query — select id from scores order by points desc,id limit 2"
+SQL,List ids of team A in increasing order,Medium,"SQLite · List ids of team A in increasing order. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 1
+3",,Passed,Reference query — select id from scores where team='A' order by id
+SQL,List ids with scores from 5 through 15 inclusive in increasing id order,Medium,"SQLite · List ids with scores from 5 through 15 inclusive in increasing id order. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 1
+2
+3",,Passed,Reference query — select id from scores where points between 5 and 15 order by id
+SQL,List team and total points per team alphabetically,Medium,"SQLite · List team and total points per team alphabetically. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output A|25
+B|15",,Passed,"Reference query — select team,sum(points) from scores group by team order by team"
+SQL,List team and count per team alphabetically,Medium,"SQLite · List team and count per team alphabetically. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output A|2
+B|2",,Passed,"Reference query — select team,count(*) from scores group by team order by team"
+SQL,List team and minimum points per team alphabetically,Medium,"SQLite · List team and minimum points per team alphabetically. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output A|10
+B|0",,Passed,"Reference query — select team,min(points) from scores group by team order by team"
+SQL,List team and maximum points per team alphabetically,Medium,"SQLite · List team and maximum points per team alphabetically. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output A|15
+B|15",,Passed,"Reference query — select team,max(points) from scores group by team order by team"
+SQL,List teams with at least two members alphabetically,Hard,"SQLite · List teams with at least two members alphabetically. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output A
+B",,Passed,Reference query — select team from scores group by team having count(*)>=2 order by team
+SQL,List ids above the overall average in increasing order,Hard,"SQLite · List ids above the overall average in increasing order. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 2
+3",,Passed,Reference query — select id from scores where points>(select avg(points) from scores) order by id
+SQL,Return second largest distinct points,Hard,"SQLite · Return second largest distinct points. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 10",,Passed,Reference query — select distinct points from scores order by points desc limit 1 offset 1
+SQL,List id and twice its points by ascending id,Hard,"SQLite · List id and twice its points by ascending id. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 1|20
+2|30
+3|30
+4|0",,Passed,"Reference query — select id,points*2 from scores order by id"
+SQL,List id and cumulative points by ascending id,Hard,"SQLite · List id and cumulative points by ascending id. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 1|10
+2|25
+3|40
+4|40",,Passed,"Reference query — select id,sum(points) over(order by id) from scores order by id"
+SQL,"List id and dense rank by points descending, output by ascending id",Hard,"SQLite · List id and dense rank by points descending, output by ascending id. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 1|2
+2|1
+3|1
+4|3",,Passed,"Reference query — select id,dense_rank() over(order by points desc) from scores order by id"
+SQL,List id and team total by ascending id,Hard,"SQLite · List id and team total by ascending id. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 1|25
+2|15
+3|25
+4|15",,Passed,"Reference query — select id,sum(points) over(partition by team) from scores order by id"
+SQL,List ids tied for highest points in ascending order,Hard,"SQLite · List ids tied for highest points in ascending order. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 2
+3",,Passed,Reference query — select id from scores where points=(select max(points) from scores) order by id
+SQL,Return maximum minus minimum points,Hard,"SQLite · Return maximum minus minimum points. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 15",,Passed,Reference query — select max(points)-min(points) from scores
+SQL,List ids with even points in ascending order,Hard,"SQLite · List ids with even points in ascending order. Table scores(id INTEGER PRIMARY KEY, team TEXT, points INTEGER). Sample rows (1,'A',10),(2,'B',15),(3,'A',15),(4,'B',0); Expected output 1
+4",,Passed,Reference query — select id from scores where points%2=0 order by id

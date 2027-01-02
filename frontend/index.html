@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Prepare for software interviews with role-based assessments, coding practice, skill reports and a personalized study roadmap."
+    />
+    <link rel="icon" href="/preppath.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link
+      rel="preload"
+      href="/node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <meta name="author" content="Sumeet Kumar Monti" />
+    <style>
+      .maker { background:#111c40; color:#fff; font-family:var(--body,system-ui) }
+      .maker-inner { max-width:1116px; width:92%; margin:auto; display:flex; align-items:center; gap:8px; min-height:62px }
+      .maker a { display:flex; align-items:center; gap:7px; color:#e0e9ff; font-size:13px; font-weight:650; padding:0 10px; min-height:44px; border-radius:10px; text-decoration:none }
+      .maker a:hover,.maker a:focus-visible { background:#253560; color:white }
+      .maker svg { width:17px; height:17px }
+      .maker .creator { margin-right:auto; padding:0; gap:10px; color:white; line-height:1.4 }
+      .maker img { border-radius:50%; width:38px; height:38px; border:2px solid #abbbff }
+      .maker small { display:block; font-size:11px; color:#c0cefa; font-weight:500 }
+      .maker .work { background:#263866; padding-inline:15px; min-height:38px }
+      body:has(.checkBox[open]) .maker { display:none }
+      body .summit .downloadApp { background:var(--card); color:var(--accent); border:1px solid var(--border) }
+      body .summit .timeNav { background:transparent; padding:0; border:none; gap:14px }
+      body .summit .timeNav a { background:var(--card); border:1px solid var(--border); box-shadow:0 4px 14px #10245008 }
+      body .summit .timeNav a:hover,body .summit .downloadApp:hover { border-color:var(--accent); background:var(--soft) }
+      body .summit .launch h1 { letter-spacing:-.05em }
+      @media(max-width:640px){
+        .maker-inner { gap:0; min-height:58px }
+        .maker a:not(.creator) { justify-content:center; width:44px; padding:0 }
+        .maker a:not(.creator) span { display:none }
+        .maker .creator { gap:6px; font-size:12px }
+        .maker img { width:32px; height:32px }
+        .maker small { font-size:10px }
+        body .summit .timeNav { gap:8px }
+        body .summit .timeNav a { padding-block:10px }
+      }
+    </style>
+    <title>PrepPath · Placement practice by Sumeet Kumar Monti</title>
+    <link rel="stylesheet" href="/studio.css" />
+  </head>
+  <body>
+    <script>
+      document.documentElement.classList.toggle(
+        "dark",
+        localStorage.theme === "dark",
+      );
+    </script>
+    <nav class="maker" aria-label="Creator links">
+      <div class="maker-inner">
+        <a class="creator" href="https://sumeet-kumar-monti.vercel.app/" target="_blank" rel="noopener noreferrer">
+          <img src="/maker.webp" alt="" width="38" height="38" />
+          <span>Sumeet Kumar Monti<small>Java Backend Developer</small></span>
+        </a>
+        <a class="social" aria-label="LinkedIn" title="LinkedIn" href="https://www.linkedin.com/in/sumeetkumarmonti932003/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v12M4 4v.5M10 21V9m0 5a5 5 0 0 1 10 0v7"/></svg></a>
+        <a class="social" aria-label="GitHub" title="GitHub" href="https://github.com/SUMEETKUMARMONTI" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 22v-4c-5 1-5-3-7-3m13 7v-4c0-1-.3-2-1-2 4-.5 7-2 7-7 0-1.5-.5-3-2-4 0-1 0-2-.5-3L15 4a15 15 0 0 0-6 0L5.5 2C5 3 5 4 5 5 3.5 6 3 7.5 3 9c0 5 3 6.5 7 7-.7 0-1 1-1 2"/></svg></a>
+        <a class="work" aria-label="Portfolio" title="Portfolio" href="https://sumeet-kumar-monti.vercel.app/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v15H3zM8 6V3h8v3M3 12h18m-9-1v3"/></svg></a>
+      </div>
+    </nav>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

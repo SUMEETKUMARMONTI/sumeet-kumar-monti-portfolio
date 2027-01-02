@@ -1,0 +1,1 @@
+Write an original MCQ for the requested skill. Use message for the question and actions for four unique answer options. Set answer to the exact correct option and explanation to its justification. Never copy a published question.

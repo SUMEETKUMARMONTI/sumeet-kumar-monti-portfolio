@@ -1,0 +1,22 @@
+Skill,Topic,Level,Prompt,Options,Answer,Explanation
+DSA,Stack,Easy,DSA · Give the term for last item pushed leaves first.,,Stack,Stack — last item pushed leaves first.
+OOP,Encapsulation,Easy,OOP · Give the term for bundle state with controlled access.,,Encapsulation,Encapsulation — bundle state with controlled access.
+DBMS,Primary key,Easy,DBMS · Give the term for designated unique non-null row identity.,,Primary key,Primary key — designated unique non-null row identity.
+SQL,SELECT,Easy,SQL · Give the term for choose output expressions.,,SELECT,SELECT — choose output expressions.
+OS,Process,Easy,OS · Give the term for running program with an address space.,,Process,Process — running program with an address space.
+Computer Networks,DNS,Easy,Computer Networks · Give the term for resolve host names to records.,,DNS,DNS — resolve host names to records.
+Java,JVM,Easy,Java · Give the term for execute Java bytecode.,,JVM,JVM — execute Java bytecode.
+Spring Boot,SpringApplication.run,Easy,Spring Boot · Give the term for bootstrap the application context.,,SpringApplication.run,SpringApplication.run — bootstrap the application context.
+Python,list,Easy,Python · Give the term for mutable ordered sequence literal using brackets.,,list,list — mutable ordered sequence literal using brackets.
+FastAPI,FastAPI(),Easy,FastAPI · Give the term for create the application object.,,FastAPI(),FastAPI() — create the application object.
+HTML,main,Easy,HTML · Give the term for mark the dominant page content.,,main,main — mark the dominant page content.
+CSS,margin,Easy,CSS · Give the term for space outside a border.,,margin,margin — space outside a border.
+JavaScript,const,Easy,JavaScript · Give the term for declare a block scoped binding that cannot be reassigned.,,const,const — declare a block scoped binding that cannot be reassigned.
+React,useState,Easy,React · Give the term for store local state with a setter.,,useState,useState — store local state with a setter.
+REST APIs,GET,Easy,REST APIs · Give the term for retrieve a resource representation.,,GET,GET — retrieve a resource representation.
+Git,init,Easy,Git · Give the term for create an empty repository.,,init,init — create an empty repository.
+Verbal Ability,Concise,Easy,Verbal Ability · Give the term for brief but clear.,,Concise,Concise — brief but clear.
+Projects,README,Easy,Projects · Give the term for explain setup and basic use.,,README,README — explain setup and basic use.
+HR Interview,Situation,Easy,HR Interview · Give the term for describe the background in STAR.,,Situation,Situation — describe the background in STAR.
+Aptitude,Quantitative,Easy,Aptitude · Give the term for 21.,,Quantitative,Multiply the price by 0.70. Result = 21
+Aptitude,Quantitative,Medium,Aptitude · Give the term for 126.,,Quantitative,Multiply the price by 0.70. Result = 126

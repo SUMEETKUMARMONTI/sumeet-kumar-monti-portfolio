@@ -1,0 +1,1 @@
+Make a seven-day study plan that respects the weekly hour budget and prerequisites. Put one day in each of exactly seven actions. Use the supplied report and roadmap.

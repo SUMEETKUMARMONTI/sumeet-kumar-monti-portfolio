@@ -1,0 +1,248 @@
+.todayPlan select {
+  width: auto;
+  margin: 0;
+}
+.todayPlan progress,
+.coach progress {
+  width: 100%;
+  height: 10px;
+  accent-color: var(--primary);
+}
+.todayPlan details,
+.coach details {
+  border-top: 1px solid var(--border);
+  padding: 12px 0;
+}
+.todayPlan details[open],
+.coach details[open] {
+  padding: 16px;
+  background: var(--bg);
+  border-radius: 14px;
+}
+.todayPlan details summary,
+.coach summary {
+  cursor: pointer;
+  font-weight: 650;
+  color: var(--accent);
+  padding: 6px 0;
+}
+.todayPlan h2 {
+  margin: 0;
+}
+.todayPlan small {
+  letter-spacing: 0;
+}
+.metricGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+.metricGrid > div {
+  background: var(--bg);
+  padding: 14px;
+  border-radius: 12px;
+}
+.metricGrid small {
+  text-transform: capitalize;
+}
+button.flagQuestion {
+  font-size: 0.8rem;
+  color: inherit;
+  background: none;
+  text-decoration: underline;
+  padding: 8px 0;
+}
+.todayPlan progress,
+.coach progress {
+  border: 0;
+  border-radius: 100px;
+  background: var(--bg);
+  overflow: hidden;
+}
+.todayPlan progress::-webkit-progress-bar,
+.coach progress::-webkit-progress-bar {
+  background: var(--bg);
+}
+.todayPlan progress::-webkit-progress-value,
+.coach progress::-webkit-progress-value {
+  background: var(--accent);
+  border-radius: 100px;
+}
+.coach audio {
+  max-width: 100%;
+}
+.studyFocus {
+  margin: auto;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  width: min(560px, 94vw);
+  max-height: 92dvh;
+  padding: clamp(16px, 4vw, 30px);
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+.studyFocus::backdrop {
+  background: #08173abb;
+}
+.studyFocus h2,
+.studyFocus p {
+  margin: 14px 0;
+}
+.studyFocus textarea {
+  display: block;
+  width: 100%;
+  font: 1rem/1.5 monospace;
+  margin: 6px 0;
+}
+.studyFocus .compare {
+  display: block;
+  margin-top: 18px;
+  width: 100%;
+}
+.studyFocus section,
+.practiceNotice,
+.focusClock {
+  background: var(--bg);
+  padding: 14px;
+  border-radius: 12px;
+  margin-top: 14px;
+}
+.studyFocus section p {
+  white-space: pre-wrap;
+  margin-bottom: 0;
+}
+.focusClock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--accent);
+}
+.focusClock strong {
+  font-size: 1.65rem;
+  font-variant-numeric: tabular-nums;
+}
+.studyFocus button {
+  min-height: 44px;
+}
+body:has(.studyFocus[open]) {
+  overflow: hidden;
+}
+.kitGrid,
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.kitGrid button {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  text-align: left;
+  background: var(--bg);
+  padding: 14px 10px;
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+.kitGrid button svg {
+  color: var(--accent);
+}
+.kitGrid button:hover {
+  border-color: var(--accent);
+}
+@media (min-width: 850px) {
+  .kitGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.placement fieldset {
+  border: 1px solid var(--border);
+  padding: 12px;
+  border-radius: 12px;
+  min-width: 0;
+  margin: 12px 0;
+}
+.placement legend {
+  font-weight: 600;
+  max-width: 100%;
+}
+.placement label {
+  display: block;
+  min-width: 0;
+  margin: 8px 0;
+}
+.placement input:not([type="checkbox"]) {
+  width: 100%;
+  min-width: 0;
+}
+.placement button {
+  margin: 5px 4px 5px 0;
+  white-space: normal;
+}
+.placement button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--card);
+}
+.placement .criterion {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 8px;
+}
+.placement .criterion input {
+  width: 20px;
+  flex: none;
+}
+.placement audio {
+  width: 100%;
+}
+.placement progress {
+  width: 100%;
+  accent-color: var(--accent);
+}
+.placement .panel {
+  padding: 0;
+  border: none;
+  box-shadow: none;
+}
+.scoreCells {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin: 6px 0 14px;
+}
+.scoreCells span {
+  padding: 7px 4px;
+  border-radius: 6px;
+  font-size: 0.79rem;
+  font-weight: 600;
+  flex: 1;
+  text-align: center;
+}
+.scoreCells .low {
+  color: #902916;
+  background: #ffe4d6;
+}
+.scoreCells .met {
+  color: #095644;
+  background: #cbf6e6;
+}
+.placement progress {
+  display: block;
+  height: 9px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 10px;
+  margin: 10px 0;
+  background: var(--border);
+}
+.placement progress::-webkit-progress-bar {
+  background: var(--border);
+}
+.placement progress::-webkit-progress-value {
+  background: var(--accent);
+  border-radius: 10px;
+}
