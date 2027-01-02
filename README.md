@@ -63,3 +63,9 @@ The [browser tests](test.mjs) use the static build in `out/` and exercise all ei
 ## Deployment
 
 Vercel builds pushes to `main` and publishes the [production site](https://sumeet-kumar-monti.vercel.app/). The [build preparation script](prepare.mjs) generates the social preview, sitemap and robots file. Production settings live in Vercel.
+
+## PrepPath
+
+[Browser practice app](https://sumeet-kumar-monti.vercel.app/preppath) · [Full source and Docker setup](https://github.com/SUMEETKUMARMONTI/sumeet-kumar-monti-portfolio/tree/preppath-source) · [Download source](public/preppath/PrepPath.zip)
+
+The full edition runs Spring Boot, PostgreSQL and React. Follow the AI setup guide on the source branch for optional Gemini and Groq support. The public browser edition runs locally in your browser.
